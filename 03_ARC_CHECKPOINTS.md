@@ -202,3 +202,16 @@ the finalized prose.
 - Ein, Tiona, Tione, and Lefiya remain in the chamber, unable to determine where Bell has gone. The chapter ends with Bell encountering an unidentified voice/light beyond the boundaries of his former world.
 - **Handoff:** Chapter 87, “We Meet Again,” begins in the intermediate space and identifies the familiar voice as Astra. Preserve the Chapter 86 cliffhanger; do not name Astra in Chapter 86's closing passage.
 - **Status:** Working draft stored at the author's request; not finalized/locked. This chapter does not advance the latest author-approved Arc 8 continuity checkpoint beyond Chapter 75. Do not silently promote its new events or implications into the master continuity ledger.
+
+
+## Arc 8 Chapter 79 — “Leads” [DRAFT COMPLETE — NOT FINALIZED / LOCKED]
+
+- **Manuscript:** `Manuscript/Chapter 079 - Leads.md`.
+- Finn's investigation narrows the insect-monster lead to Melen. Informants report unusual maritime activity and strange magic stones washing ashore. Finn suspects the sewage system may be used to move the monsters, but this remains an unconfirmed theory.
+- Loki proposes an expedition consisting of the female members of the Loki Familia, with the male members guarding Twilight Manor. Finn accepts preparations despite his reservations.
+- Ais, Alicia, and Lefiya discuss their postponed plan to ask Bell on a date. Ais's damaged Durandal, finances, and fried-potato-ball purchase are chapter events; the seller's debt and the potatoes' Rakian origin are reported details, not independently verified facts.
+- Alicia remains curious about Bell's extraordinary mana without discovering its source.
+- A ship carrying Amazonesses is heading toward Melen; its precise affiliation and purpose remain [OPEN].
+- Ein reports that she has connections to the original Filvis and warns Bell about an insect-monster shipment bound for Melen. Bell decides to investigate after preparing.
+- This chapter bridges Chapter 78's Hearth Manor sequence and Chapter 80's Melen arrival. Exact chronology and travel duration remain [OPEN].
+- Chapter 79 is a working draft, not an approved continuity checkpoint. Chapter 75 remains the latest author-approved Arc 8 checkpoint recorded here.
