@@ -159,9 +159,9 @@ overwrite a user-approved finalized chapter with a draft.
 
 ## Current working manuscript endpoint — 2026-11-27
 
-- The highest-numbered file in `Manuscript/` is Chapter 84, “The Break.”
+- The highest-numbered file in `Manuscript/` is Chapter 88, “Gojo Toki.” Chapters 85, 86, 87, and 88 are present; Chapter 86 was added on 2026-11-29 as a working draft.
 - Chapter 79 is absent from the current `main` branch. Treat it as a repository gap until an authoritative source is supplied; do not infer, recreate, or renumber it.
-- Chapters 80–84 are present as working drafts stored at the author's request. They are not finalized/locked and do not advance the latest author-approved Arc 8 checkpoint beyond Chapter 75.
+- Chapters 80–86 are present as working drafts stored at the author's request. They are not finalized/locked and do not advance the latest author-approved Arc 8 checkpoint beyond Chapter 75. Chapters 87–88 are also present as the transition into the Jujutsu Kaisen crossover sequence; their status is described separately below.
 - Chapter 84 uses “Filvis” in the public scene with outside visitors; “Ein” remains the private name used in private scenes, following the author's explicit 2026-11-23 correction. This naming convention does not resolve the Dionysus-associated Filvis record or the Chalia/Challia surname conflict.
 - Chapter 71 remains present in both the working `Manuscript/` path and the historical Arc 8 path with identical blob contents. Preserve both copies and the Chapter 71-onward storage rule; do not move, duplicate, or delete either file.
 
@@ -186,3 +186,13 @@ overwrite a user-approved finalized chapter with a draft.
 - Toki is already capable of manipulating cursed energy and using Reverse Cursed Technique at age four. The clan regards him as a prodigy, and his family's standing is elevated from a branch household to the main clan.
 - **Continuity boundary:** Toki's innate cursed technique has not yet formally manifested. The chapter places the expected manifestation around age five and leaves its identity unresolved. His former identity and Chronos nature are known to Toki but have not been disclosed to the Gojo clan.
 - **Status caution:** This is a Jujutsu Kaisen crossover working draft, not a finalized/locked chapter or an update to the main DanMachi continuity ledger. Do not infer the nature of Toki's innate technique, the extent of his retained powers, or the clan's knowledge beyond what the chapter establishes.
+
+
+## Arc 8 — Chapters Eighty-Five through Eighty-Seven [WORKING DRAFTS — NOT FINALIZED / LOCKED]
+
+- `Manuscript/Chapter 085 - Information.md` — Chapter Eighty-Five, “Information.” **[WORKING DRAFT]** Bell and Ein/Filvis compare their investigation into suspicious cargo and possible illegal monster transportation around Melen with the Loki Familia girls' investigation into insect-type monsters. The groups exchange information and consider coordinating their efforts. Preserve the chapter's distinction between confirmed observations, reports, suspicions, and unanswered questions.
+- `Manuscript/Chapter 086 - Ambush and Goodbye.md` — Chapter Eighty-Six, “Ambush and Goodbye.” **[WORKING DRAFT — ADDED 2026-11-29]** Two days after the campsite agreement, Bell and the Loki Familia's female members have uncovered hideouts, concealed tunnels, and suspicious storage rooms containing cages not intended for ordinary livestock. A message claims Lefiya has been captured and requests Tiona, Tione, and Bell at a disclosed location. Bell suspects a trap but agrees to go. In a dark underground hall, Lefiya is found chained but apparently unharmed; Kali is seated on a throne with Dionysus beside her. Dionysus revokes his contract with Bell and invokes Arcanum to banish him from the Lower World. Dionysus is returned to the heavens for unauthorized Arcanum use and violation of the agreement, while Bell is displaced beyond the Lower World. Ein, Tiona, Tione, and Lefiya are left behind. The chapter ends with Bell encountering an unidentified voice/light beyond his former world.
+- `Manuscript/Chapter 087 - We Meet Again.md` — Chapter Eighty-Seven, “We Meet Again.” **[WORKING DRAFT]** Continues Bell's displacement: he drifts in an intermediate region between established worlds and reconnects with Astra, who explains that the world is rejecting his return under restrictions that cannot presently be overcome. The chapter's further developments remain governed by its manuscript text.
+- Chapter 86's unidentified voice at the ending is intentionally left unnamed in that chapter; Chapter 87 identifies the familiar voice as Astra. Do not disclose that identity earlier than the Chapter 87 reveal when preserving Chapter 86's suspense.
+- These chapters are repository working drafts, not finalized/locked chapters. Their events should not be promoted into the approved master continuity ledger until the author explicitly finalizes them.
+- Chapter 79 remains absent from `Manuscript/`; do not infer its contents or fill the gap.
