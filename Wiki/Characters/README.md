@@ -9,6 +9,7 @@ This directory is a starting index. It does not imply that every character's com
 - [Bell Cranel](Bell-Cranel.md) — protagonist; retelling-specific development and confirmed checkpoints.
 - [Ein](Ein.md) — central figure in the Arc 8 purification sequence; awakened and identified as Bell's girlfriend in author-approved Chapter 75. Later drafts use Ein privately and Filvis publicly in Chapter 84, per the author's explicit naming direction.
 - [Senku Ishigami / Fels](Senku-Ishigami-Fels.md) — Fels, the Fool, is restored by Bell in Chapter 78 and remembers the identity Senku Ishigami. The profile is based on an author-accepted draft and is not finalized/locked.
+- [Gojo Toki — Temporal Abilities](Gojo-Toki-Temporal-Abilities.md) — author-established reference for Domain Expansion: Omega (The End), Technique Reversal: Ephemeral, and the theoretical Maximum Output Made in Heaven.
 
 ## Additional character records
 
