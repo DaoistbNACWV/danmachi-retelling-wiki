@@ -117,3 +117,13 @@ This page makes the limits of the current archive visible. It should be updated 
 - The chapter introduces the AU “Seventieth-Floor Retreat” as a historical event associated with Fels's descent to the seventieth floor.
 - **Open:** restoration spell name and mechanics; the full history of the Seventieth-Floor Retreat; the scope of Senku's recovered memories; Senku's current Falna/Level/Familia (if any); and the outcome of his renewed research.
 - This is not yet labeled finalized/locked. Do not present its new crossover material or AU historical event as DanMachi canon.
+
+
+## Audit update — 2026-11-29
+
+- **New manuscript file:** `Manuscript/Chapter 079 - Leads.md` was added to `main` as a draft complete at the author's request. It fills the previous Chapter 79 file gap between Chapters 78 and 80; it is not finalized/locked.
+- **Chapter sequence:** Chapter 79 supplies a narrative bridge from Chapter 78's Hearth Manor sequence to Chapter 80's arrival in Melen. The exact dates and travel duration remain unresolved.
+- **Chapter 79 contents:** Finn's Melen lead, his sewage-network theory, Loki's proposed female-led expedition, Ais/Alicia/Lefiya's private conversation, Alicia's curiosity about Bell's mana, an Amazoness ship travelling toward Melen, and Ein's warning to Bell about an insect-monster shipment are draft-only events.
+- **Continuity boundaries:** The strange magic stones, suspected sewage route, shipment's source and purpose, Amazoness ship affiliation, and exact travel chronology remain unverified/open. Ein and the original Filvis must remain distinct.
+- **Status:** Chapter 79 does not advance the latest author-approved Arc 8 checkpoint beyond Chapter 75. Do not promote its draft-only events to approved master continuity until the author finalizes it.
+- **Previous audit correction:** The 2026-11-27 statements that Chapter 79 was absent are historical and are superseded by this update.
