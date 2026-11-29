@@ -257,3 +257,18 @@ too.
 - Chapter 79 is absent from the current `main` branch. Do not infer its contents or bridge the Chapter 78-to-80 transition.
 - Chapter 84 follows the author's explicit public/private naming direction: “Filvis” is used in the public scene with outside visitors, while “Ein” remains the private name used in private scenes. This does not resolve the Dionysus-associated Filvis record or the Chalia/Challia spelling conflict.
 - Chapters 80–84 introduce draft-only Melen/coastline activity, the Loki Familia's Leviathan-seal inspection, and a Kali-led fleet approaching Melen. Do not treat the fleet's purpose, the seal's broader history, or these events as approved continuity.
+
+
+## Arc 8 — Chapter Seventy-Nine: “Leads” [DRAFT COMPLETE — NOT FINALIZED / LOCKED]
+
+- **Manuscript:** `Manuscript/Chapter 079 - Leads.md`.
+- Finn's investigation into the insect-type monsters narrows to Melen. Reports of unusual maritime activity and strange magic stones washing ashore are leads, not confirmed explanations.
+- Finn suspects Melen's sewage network may be used to transport the monsters. This is a working theory; the route, responsible party, and purpose remain [OPEN].
+- Loki proposes sending the female members of the Loki Familia to Melen while the male members guard Twilight Manor. Finn reluctantly accepts preparations. The proposal is Loki's decision, not a confirmed tactical necessity.
+- Ais, Alicia, and Lefiya privately discuss their postponed plan to ask Bell on a date. Ais reports having a damaged Durandal, only fifteen million valis in the bank against a stated forty-million-valis concern, and purchasing 36,000 fried potato balls for 1.8 million valis. The seller's debt and the Rakian origin of the potatoes are reported by Ais and are not independently verified.
+- Alicia is fascinated by Bell's unusual mana but has no definitive explanation for it.
+- A ship carrying Amazonesses is travelling toward Melen. Its exact affiliation, occupants, purpose, and relationship to the other Melen activity remain [OPEN].
+- Ein tells Bell that she has connections to the original Filvis and warns him of an incoming shipment of insect-type monsters. Bell trusts her report and decides to investigate Melen after preparing.
+- **Identity boundary:** Ein and the original Filvis remain distinct. No identity merger is established.
+- **Chronology bridge:** Chapter 79 links Chapter 78's Hearth Manor sequence to Chapter 80's arrival in Melen. Exact dates and travel duration remain [OPEN].
+- **Status:** Draft complete; stored at the author's request; not finalized/locked. Do not promote its new events into approved master continuity until author finalization.
