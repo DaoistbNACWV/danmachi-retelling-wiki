@@ -190,3 +190,15 @@ the finalized prose.
 - Chapter 84 uses “Filvis” for Ein in the public scene with outside visitors; “Ein” remains the private name used in private scenes, per the author's explicit 2026-11-23 correction. The relationship to the Dionysus-associated Filvis record and the Chalia/Challia spelling remain unresolved.
 - Chapter 79 is absent from `Manuscript/`; no contents or Chapter 78-to-80 transition should be inferred.
 - Chapter 75 remains the latest author-approved Arc 8 checkpoint recorded here.
+
+
+## Arc 8 — Chapter Eighty-Six: “Ambush and Goodbye” [WORKING DRAFT — NOT FINALIZED / LOCKED]
+
+- **Manuscript:** `Manuscript/Chapter 086 - Ambush and Goodbye.md`.
+- Two days after the agreement at the campsite, Bell and the Loki Familia's female members have uncovered multiple hideouts, hidden tunnels, and suspicious storage rooms containing cages unsuitable for ordinary livestock.
+- A message delivered by an Amazoness claims Lefiya has been captured. The captors specifically request Tiona, Tione, and Bell, and disclose a location. Bell recognizes the invitation as suspicious but agrees to accompany the twins because Lefiya may be in danger.
+- The group enters a dark underground hall. Lefiya is chained but appears unharmed. Kali is seated on a throne, with Dionysus beside her.
+- Dionysus revokes his contract with Bell and invokes Arcanum to vanish Bell from the Lower World. Dionysus is sent back to the heavens for unauthorized Arcanum use and violation of the agreement; Bell is displaced beyond the Lower World.
+- Ein, Tiona, Tione, and Lefiya remain in the chamber, unable to determine where Bell has gone. The chapter ends with Bell encountering an unidentified voice/light beyond the boundaries of his former world.
+- **Handoff:** Chapter 87, “We Meet Again,” begins in the intermediate space and identifies the familiar voice as Astra. Preserve the Chapter 86 cliffhanger; do not name Astra in Chapter 86's closing passage.
+- **Status:** Working draft stored at the author's request; not finalized/locked. This chapter does not advance the latest author-approved Arc 8 continuity checkpoint beyond Chapter 75. Do not silently promote its new events or implications into the master continuity ledger.
