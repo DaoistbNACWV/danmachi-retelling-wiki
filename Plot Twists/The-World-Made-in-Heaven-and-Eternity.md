@@ -42,8 +42,12 @@ His ambition is deliberately straightforward: he wants to be the fastest.
 - His cursed-energy pool is the **third largest**, behind Gojo Satoru and Yuta Okkotsu.
 - Total Black Flashes: **32,890**.
 - Most consecutive Black Flashes: **57**.
+- Each Black Flash Naoya lands restores some of his cursed energy.
+- Black Flash experience further sharpens his perception and understanding of cursed energy.
+- His RCT reverses the biological aging imposed by Instantaneous Movement by creating new cells to replace old ones; it does not merely replicate existing cells.
+- By the time he meets Toki, the calculated accumulated body-aging equivalent is approximately **400 years**. This is not his chronological age or his unreversed current appearance.
 
-These are the revised story's records, not claims about canon JJK.
+These are the revised story's records and mechanics, not claims about canon JJK. The detailed RCT cell-creation process, the exact Black Flash energy recovery amount, and the assumptions behind the 400-year calculation remain open. See the [dedicated Naoya Zenin character profile](../Wiki/Characters/Naoya-Zenin.md) for the fuller reference.
 
 ---
 
@@ -241,6 +245,9 @@ The intended satisfaction is that Naoya's ambition and technique matter to the s
 5. Do not confuse Instantaneous Movement with Divergent Fist. Its defining registration order is reversed: impact first, physical strike afterward.
 6. Do not claim Instantaneous Movement bypasses Infinity or Eternity. Both cancel its effect.
 7. Do not make Naoya a disposable villain or assume he must lose to Maki or Toki. His revised role is a valued character and asset to Toki.
+8. Preserve Naoya's RCT cellular replacement: he creates new cells to replace old ones and uses this to reverse Instantaneous Movement's biological aging. Do not invent the detailed process.
+9. Preserve the distinction between his approximately 400-year accumulated body-aging calculation and chronological age; it is not a statement that he has literally lived for 400 years.
+10. Each Black Flash Naoya lands restores some cursed energy and further refines his perception/understanding of cursed energy. The exact recovery amount is open.
 8. Do not make Made in Heaven accelerate Toki. Eternity shields him from everything, including the acceleration and universal reset.
 9. Do not erase Toki's memories or reconstruct his identity during the reset.
 10. Preserve the distinction between the fictional cosmological rule and real-world physics.
@@ -252,6 +259,9 @@ The intended satisfaction is that Naoya's ambition and technique matter to the s
 
 **Established in discussion**
 - Naoya's revised personality, motivation, power standing, cursed-energy ranking, and Black Flash records.
+- Black Flash as a source of increased cursed-energy perception/understanding and cursed-energy recovery for Naoya.
+- RCT cellular replacement as Naoya's method of reversing Instantaneous Movement's biological aging; the detailed cell-creation process remains open.
+- Approximately 400 years as the calculated accumulated body-aging equivalent by Naoya's meeting with Toki, not chronological age.
 - Instantaneous Movement's core principle and its relationship to Infinity and Eternity.
 - Morning Peacock as Naoya's personal technique, inspired by Might Guy.
 - The World as Toki's self-stagnation.
