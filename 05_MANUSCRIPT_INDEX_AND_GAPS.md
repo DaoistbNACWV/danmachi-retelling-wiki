@@ -210,3 +210,12 @@ overwrite a user-approved finalized chapter with a draft.
 - Preserve the distinction between Ein and the original Filvis. Do not merge their identities.
 - This chapter bridges Chapter 78's Hearth Manor sequence and the existing Chapter 80 Melen-arrival draft. Exact dates, travel duration, and the complete chronology remain [OPEN].
 - **Status:** Draft complete and stored at the author's request; not finalized/locked. Its new events and details are not approved master continuity until the author explicitly finalizes the chapter.
+
+
+## Jujutsu Kaisen crossover — Chapter Ninety-One [WORKING DRAFT — STORED AT AUTHOR'S REQUEST]
+
+- `Manuscript/Chapter 091 - Uncle Gojo.md` — Chapter Ninety-One, “Uncle Gojo.” **[WORKING DRAFT — STORED AT AUTHOR'S REQUEST]** Gojo Satoru visits his nephew Toki after the Star Plasma Vessel mission fails. Satoru asks how Toki understands Reverse Cursed Technique; Toki explains its positive-energy production through combining negative cursed energy and offers comfort as Satoru grieves Riko Amanai's death.
+- Toki then asks Satoru to activate Infinity and tests Eternity on his hand. He applies a zero-time condition to the movement, allowing his hand to bypass the spatial intervals that make Infinity's approach effectively unreachable. Toki explains the interaction through the familiar Zeno's-paradox analogy and distinguishes his temporal bypass from ordinary spatial manipulation.
+- The chapter establishes this as a demonstrated interaction between Toki's Eternity and Satoru's Infinity in the crossover narrative. It does not establish that Toki can bypass every defensive technique or affect every possible target; Toki explicitly acknowledges that his technique has conditions and untested limitations.
+- **Continuity note:** The chapter's mathematical language is Toki's explanatory model, not a claim that division by zero literally equals zero. The described effect is the removal of the temporal interval required for the movement, not ordinary arithmetic.
+- This chapter is a working draft stored at the author's request, not marked finalized or locked. Do not silently promote its events or mechanics into the master continuity ledger until the author explicitly finalizes it.
