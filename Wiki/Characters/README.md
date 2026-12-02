@@ -11,6 +11,7 @@ This directory is a starting index. It does not imply that every character's com
 - [Senku Ishigami / Fels](Senku-Ishigami-Fels.md) — Fels, the Fool, is restored by Bell in Chapter 78 and remembers the identity Senku Ishigami. The profile is based on an author-accepted draft and is not finalized/locked.
 - [Gojo Toki — Skill Kit & Abilities](Gojo-Toki-Skill-Kit.md) — general reference for Time Manipulation, Eternity, Stale State, The World, Shared Eternity, retained knowledge, and open mechanics.
 - [Gojo Toki — Domain Expansion & Technique Reversal](Gojo-Toki-Temporal-Abilities.md) — separate reference for Domain Expansion: Omega (The End), Technique Reversal: Ephemeral, and the theoretical Maximum Output Made in Heaven.
+- [Naoya Zenin](Naoya-Zenin.md) — character profile covering his cursed-energy mastery, Black Flash records and recovery, RCT cellular replacement and age reversal, accumulated body-aging calculation, Instantaneous Movement, and role in Toki's development.
 
 ## Additional character records
 
