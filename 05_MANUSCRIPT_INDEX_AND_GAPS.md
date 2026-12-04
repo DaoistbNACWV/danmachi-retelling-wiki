@@ -219,3 +219,23 @@ overwrite a user-approved finalized chapter with a draft.
 - The chapter establishes this as a demonstrated interaction between Toki's Eternity and Satoru's Infinity in the crossover narrative. It does not establish that Toki can bypass every defensive technique or affect every possible target; Toki explicitly acknowledges that his technique has conditions and untested limitations.
 - **Continuity note:** The chapter's mathematical language is Toki's explanatory model, not a claim that division by zero literally equals zero. The described effect is the removal of the temporal interval required for the movement, not ordinary arithmetic.
 - This chapter is a working draft stored at the author's request, not marked finalized or locked. Do not silently promote its events or mechanics into the master continuity ledger until the author explicitly finalizes it.
+
+
+## Jujutsu Kaisen crossover — Chapters Eighty-Nine and Ninety [MANUSCRIPT STATUS: APPROVAL NOT EXPLICITLY RECORDED]
+
+- `Manuscript/Chapter 089 - Awakening.md` — Chapter Eighty-Nine, “Awakening.” The five-year-old Toki undergoes a Gojo-clan appraisal. The chapter establishes the manifestation and examination of his innate cursed technique, identified in the surrounding sequence as Time Manipulation. The ceremony and technique discovery are manuscript events; no explicit finalized/author-approved marker was found in the chapter or its add/index commits.
+- `Manuscript/Chapter-90-The-Prodigy.md` — Chapter Ninety, “The Prodigy.” One week after Toki's fifth birthday, he tests an application that suspends moving objects and releases them with accumulated momentum/energy. The draft describes a ten-second upper limit for this experiment and demonstrates a projectile test. Treat these as chapter-specific working mechanics, not finalized universal limits, until approval is recorded.
+- **[CONFLICT] Memory-return age:** Chapter 88 describes four-year-old Toki as already remembering Bell/Chronos, while the established author premise places the return of those memories at the awakening age of five. Chapter 89's “Awakening” is the innate-technique appraisal; it does not explicitly resolve the memory-return timing. Preserve both source records and request author resolution; do not rewrite either chapter or assume the title resolves the conflict.
+
+## Jujutsu Kaisen crossover — Chapter Ninety-Two [MANUSCRIPT STATUS: APPROVAL NOT EXPLICITLY RECORDED]
+
+- `Manuscript/Chapter 092 - Limits.md` — Chapter Ninety-Two, “Limits.” Toki reasons from Eternity and his innate Time Manipulation toward a second application named **The World**. The chapter describes self-imposed temporal stagnation combined with Eternity as a means for Toki to remain capable of acting during the stopped-time condition. This is a discovery/explanation in the chapter, not evidence that every boundary, duration, cost, or matchup has been finalized.
+- Chapter 92 was added to the repository on 2026-12-02. Its file and add commit do not explicitly identify it as author-approved or finalized/locked. Keep its manuscript approval status [OPEN].
+- Chapter 90 and Chapter 92 were likewise added without an explicit approval marker in the file or add commit. Do not silently classify them as finalized chapters.
+
+## Crossover manuscript sequence — current repository endpoint
+
+- The current JJK crossover sequence in `Manuscript/` includes Chapters 087–092, with Chapter 90 stored as `Chapter-90-The-Prodigy.md` and Chapter 91 as `Chapter 091 - Uncle Gojo.md`. Preserve these existing filenames; do not normalize or renumber them automatically.
+- Chapter 91's add/index record marks it as a working draft. It depicts Satoru visiting Toki after the Star Plasma Vessel mission, discussing Reverse Cursed Technique, and testing Toki's Eternity against Infinity. Its claims remain draft-scoped.
+- The latest numbered manuscript file presently verified is Chapter 92. Chapter 93 is not present in the inspected `Manuscript/` tree.
+- The crossover transition is a manuscript sequence, not a finalized continuation of the approved DanMachi continuity. Chapter 75 remains the latest explicitly author-approved Arc 8 chapter in the reviewed project references.
