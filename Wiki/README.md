@@ -3,12 +3,12 @@
 > **The archive of a different legend.**  
 > A navigable encyclopedia for the project's alternate timeline, characters, events, abilities, worldbuilding, and editorial continuity.
 
-**Wiki status:** Active · **Last initialized:** 2026-11-11 · **Last audited:** 2026-11-27  
+**Wiki status:** Active · **Last initialized:** 2026-11-11 · **Last audited:** 2026-12-04  
 **Primary repository:** [DANMACHI: RETELLING OF THE LEGEND](../README.md)
 
 ---
 
-**Manuscript status — 2026-11-27:** Chapter 84 is the highest-numbered file in `Manuscript/`; Chapters 80–84 are working drafts, Chapter 79 is absent, and Chapter 75 remains the latest explicitly author-approved Arc 8 chapter. See [Editorial Status](Editorial-Status.md).
+**Manuscript status — 2026-12-04:** Chapter 92 is the highest-numbered file in the inspected `Manuscript/` tree; Chapters 079 and 085–092 are present. The JJK crossover material remains provisional. Chapters 090 and 092 have no explicit approval marker; Chapter 075 remains the latest explicitly author-approved Arc 8 chapter in the reviewed references. Chapter 093 is absent. See [Editorial Status](Editorial-Status.md).
 
 ## Welcome
 
@@ -21,7 +21,7 @@ It is **not** a replacement for the manuscript, the master continuity files, or 
 ### Story
 
 - [Arc and chapter index](Timeline-and-Arcs.md) — the eight named arcs, known checkpoints, and migration gaps.
-- [Character directory](Characters/README.md) — character profiles and the rules for recording them, including [Bell Cranel](Characters/Bell-Cranel.md), [Ein](Characters/Ein.md), and [Senku Ishigami / Fels](Characters/Senku-Ishigami-Fels.md).
+- [Character directory](Characters/README.md) — character profiles and recording rules, including [Bell Cranel](Characters/Bell-Cranel.md), [Ein](Characters/Ein.md), [Senku Ishigami / Fels](Characters/Senku-Ishigami-Fels.md), [Gojo Toki — Skill Kit](Characters/Gojo-Toki-Skill-Kit.md), [Gojo Toki — Domain Expansion & Technique Reversal](Characters/Gojo-Toki-Temporal-Abilities.md), and [Naoya Zenin](Characters/Naoya-Zenin.md).
 - [Senku Ishigami / Fels](Characters/Senku-Ishigami-Fels.md) — Chapter 78's restored identity and crossover-specific draft status.
 
 - [World, Familias, and locations](World-and-Factions.md) — setting references and organization notes.
@@ -60,3 +60,9 @@ When a wiki summary and an authoritative project source disagree, **the authorit
 ---
 
 *This is the first structured wiki edition. Some sections intentionally contain only verified foundations and explicit gaps; they will expand as source chapters are migrated and audited.*
+
+
+## Crossover references
+
+- [Jujutsu Kaisen Worldbuilding Foundation](../JJK_WORLDBUILDING_FOUNDATION.md) — provisional reference separating JJK canon, proposed crossover rules, and unresolved mechanics.
+- [The World, Made in Heaven, and Eternity](../Plot%20Twists/The-World-Made-in-Heaven-and-Eternity.md) — provisional Toki/Naoya development concept; not finalized chapter continuity.
