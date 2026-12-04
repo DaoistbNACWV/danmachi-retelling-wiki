@@ -114,18 +114,18 @@ overwrite a user-approved finalized chapter with a draft.
 
 - `Manuscript/Chapter 076 - Relief.md` — Chapter Seventy-Six, “Relief.” **[FINALIZED / LOCKED]** Saved at the author's request on 2026-11-13.
 - The chapter follows Bell and Ein on the morning after the purification in Chapter Seventy-Five. Bell puts Ein to bed, cleans the laboratory, prepares breakfast, and accompanies her and Hestia to the Guild to arrange Ein's Hestia Familia membership.
-- The draft establishes Bell and Ein's domestic affection as an existing relationship, and records Ein's public use of the name Filvis.
+- The chapter establishes Bell and Ein's domestic affection as an existing relationship, and records Ein's public use of the name Filvis.
 - The Guild scene proposes an initial Familia registration rather than a Conversion because the examination finds no Falna. Royman Mardeel intervenes and authorizes the registration.
-- **Continuity review required before finalization:** Chapter Seventy's notes distinguish Bell's Filvis/Ein from the separate Filvis associated with Dionysus. The relationship between Ein's public identity, the Guild's Filvis Challia record, and Dionysus's separate Filvis remains unresolved in this draft. The legal basis for registration without Dionysus's approval and the Guild's examination procedure also remain to be verified.
-- This draft is not yet author-approved canon. Do not use its proposed Guild ruling or any other draft-only detail as established continuity until the author finalizes it.
+- **Continuity notes (unresolved details remain open):** Chapter Seventy's notes distinguish Bell's Filvis/Ein from the separate Filvis associated with Dionysus. The relationship between Ein's public identity, the Guild's Filvis Challia record, and Dionysus's separate Filvis remains unresolved in this draft. The legal basis for registration without Dionysus's approval and the Guild's examination procedure also remain to be verified.
+- This chapter is finalized. The Guild ruling and two-Filvis identity/record relationship remain unresolved only where the chapter or other authoritative material leaves them open; do not invent answers.
 
 
 ## Arc 8 — Chapter Seventy-Seven status [FINALIZED / LOCKED]
 
-- `Manuscript/Chapter 077 - The Opposite of Despair.md` — Chapter Seventy-Seven, “The Opposite of Despair.” **[FINALIZED / LOCKED]** Added on 2026-11-13; the Git commit message explicitly identifies it as a draft. The chapter file has no top-of-file draft banner, so retain the commit provenance and this index entry when recording its status.
-- The draft follows the Chapter 76 “Relief” draft. It opens with Bell, Ein, and Hestia returning to the Hearth Manor after the proposed Guild registration, then depicts Hestia bestowing Ein's first Falna.
-- **Chapter-established status details:** Level One; three skills — Felicitas, Sancta Natura, and Lux Aeterna; three spells — Lux Thyrsos, Lux Grail, and Eunoia. The draft does not grant Development Abilities or equipment. Elysium remains Bell's provisional theory, not a fourth skill or unlocked domain.
-- **Demonstrations in the draft:** the three skills are tested; Lux Grail and Lux Thyrsos receive initial successful castings; Eunoia achieves only an incomplete manifestation with rapidly increasing Mind consumption and successful voluntary dismissal. Sol Invictus, Aegis of Heaven, and Symphonia are not mastered.
+- `Manuscript/Chapter 077 - The Opposite of Despair.md` — Chapter Seventy-Seven, “The Opposite of Despair.” **[FINALIZED / LOCKED]** Added on 2026-11-13; the original add-commit message historically identified it as a draft; that provenance is superseded by the author's 2026-12-04 finalization confirmation.
+- The chapter follows Chapter 76, “Relief.” It opens with Bell, Ein, and Hestia returning to the Hearth Manor after the proposed Guild registration, then depicts Hestia bestowing Ein's first Falna.
+- **Chapter-established status details:** Level One; three skills — Felicitas, Sancta Natura, and Lux Aeterna; three spells — Lux Thyrsos, Lux Grail, and Eunoia. The chapter does not grant Development Abilities or equipment. Elysium remains Bell's provisional theory, not a fourth skill or unlocked domain.
+- **Demonstrations in the chapter:** the three skills are tested; Lux Grail and Lux Thyrsos receive initial successful castings; Eunoia achieves only an incomplete manifestation with rapidly increasing Mind consumption and successful voluntary dismissal. Sol Invictus, Aegis of Heaven, and Symphonia are not mastered.
 - The chapter distinguishes Ein (private name; public identity “Filvis” in the preceding draft) from the separate Filvis associated with Dionysus. Their connection and identity-record relationship remain unresolved; do not merge them.
 - **Dependency / approval caution:** Chapter 77 relies on Chapter 76's proposed Guild registration and Hestia Familia membership. Both chapters remain drafts; their new events, status details, and abilities must not be promoted to approved continuity before author approval.
 - The production note reports approximately 7,500–8,000 words. A word-token count of the current narrative body is approximately 10,014 (excluding the production note); verify the intended count during draft review.
@@ -161,9 +161,9 @@ overwrite a user-approved finalized chapter with a draft.
 
 ## Arc 1 — Chapter Three revised passage [FINALIZED / LOCKED]
 
-- `Drafts/Arc 1 - New Beginning/Chapter 003 - The Origin.md` is marked **[FINALIZED / LOCKED]** and has provisional Arc 1 placement; the exact Arc 1/2 boundary remains unverified.
+- `Drafts/Arc 1 - New Beginning/Chapter 003 - The Origin.md` is finalized/locked per author confirmation and has provisional Arc 1 placement; the exact Arc 1/2 boundary remains unverified.
 - Its revision note states that Bell does not physically age, grow, or change inside the Land of Dreams. His development there is intellectual and experiential only, and his awareness of the Being is gradual and subtle.
-- This is draft-only material, not a finalized continuity update. Do not silently promote it to locked continuity.
+- This finalized chapter passage is authoritative manuscript material; preserve the stated distinction that Bell's body does not physically age in the Land of Dreams. Do not silently promote it to locked continuity.
 
 ## Current finalized manuscript endpoint — 2026-12-04
 
