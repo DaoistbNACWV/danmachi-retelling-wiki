@@ -6,17 +6,18 @@ This page defines how the wiki distinguishes facts, retelling changes, proposals
 
 ## 1. Source-of-truth hierarchy
 
-When sources disagree, use the project's established order:
+When sources disagree, use this order:
 
-1. Latest explicit author correction or decision.
-2. Latest author-supplied chapter or draft for the active scene.
-3. Latest confirmed master continuity save or character/event/timeline ledger.
-4. Latest arc-specific save or approved checkpoint.
-5. Earlier project saves and drafts.
-6. DanMachi canon/reference material, only where compatible with the retelling.
-7. Assistant-generated suggestions, which remain proposals until accepted.
+1. Finalized manuscript.
+2. Confirmed Story Bible.
+3. Continuity ledger / master continuity.
+4. Approved outlines and arc checkpoints.
+5. Explicit author decisions in conversation, where they clarify or deliberately amend the above.
+6. Older drafts and assistant-generated suggestions.
 
-The wiki is a **derived reference**, not an authority above these sources. See [01_PROJECT_INSTRUCTIONS.md](../01_PROJECT_INSTRUCTIONS.md).
+A direct, explicit author-approved retcon may amend earlier finalized material; do not infer one from a casual discussion or a newer draft. The [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md) records the author's 2026-12-04 confirmation that every posted chapter file listed there is finalized. It supersedes older draft-status labels for those exact files.
+
+The wiki is a **derived reference**, not an authority above the manuscript.
 
 ## 2. Evidence labels
 
@@ -53,9 +54,9 @@ Manuscript approval is a separate dimension from continuity evidence. Where appl
 - Do not promote assistant-generated suggestions or drafts into established continuity without author approval.
 - When a source is missing, mark the field `[OPEN]` and identify what source is needed.
 
-## 4. Chapter status is not the same as continuity status
+## 4. Chapter status and continuity status
 
-A chapter may be present in the repository while still containing draft or provisional material. Conversely, a continuity fact may be author-confirmed even if it has not yet been explicitly written into a chapter.
+All chapter files listed in the [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md) are author-confirmed finalized/locked manuscript. Older draft labels for those files are historical and superseded. A finalized chapter may still contain a character's provisional theory, mistaken belief, rumor, or unverified report; manuscript approval does not convert every statement into objective continuity.
 
 Record both dimensions where needed:
 
