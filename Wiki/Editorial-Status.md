@@ -6,11 +6,12 @@ This page makes the limits of the current archive visible. It should be updated 
 
 ## Current state
 
-**Wiki:** Initial framework created 2026-11-11; latest audit completed 2026-12-04.  
-**Manuscript:** Partial source archive and chapter files; not a complete chapter-by-chapter Arcs 1–8 manuscript. `Manuscript/` contains Chapter 070, the working Chapter 71 copy, Chapters 072–092 with existing numbering/filename gaps, and the historical Chapter 71 copy remains preserved separately. Chapter 079 and Chapters 085–092 are now present. Chapters 072, 076–077, 080–089, and 091 have draft/working-draft status recorded in the available index or commit history; Chapters 090 and 092 have no explicit approval marker in their files or add commits. Chapter 073–074 approval status remains unclear.  
-**Latest explicitly finalized/approved Arc 8 chapter:** Chapter 75, “By My Words.” No later chapter in the reviewed sequence is marked finalized/locked.  
-**Latest numbered manuscript file:** Chapter 92, “Limits”; Chapter 93 is absent from the inspected `Manuscript/` tree.  
-**Continuity:** The DanMachi-to-JJK crossover has a substantial provisional foundation and manuscript sequence. Important identity, chronology, technique-boundary, and approval questions remain open.
+**Wiki:** Framework and reference pages remain active; manuscript approval status was author-confirmed on 2026-12-04.  
+**Manuscript:** Every individual chapter file currently posted in the repository is **[FINALIZED / LOCKED]** by the author. See [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md) for the exact 31 file paths and the two finalized source-PDF archives. Older draft/working-draft labels in historical audit entries are snapshots and are superseded for files listed in the register.  
+**Latest finalized numbered manuscript:** Chapter 92, “Limits.” Chapter 93 is not present in the inspected repository tree.  
+**Preserved duplicate:** Chapter 71 exists in both the active `Manuscript/` path and the historical Arc 8 path; both copies are finalized and remain untouched.  
+**Migration completeness:** Finalization does not mean the full Arcs 1–8 manuscript has been split into individual Markdown files. Chapters 1–61 remain represented by two source PDFs, and the known migration gaps/boundaries remain open.  
+**Continuity:** The DanMachi-to-JJK crossover chapters are finalized as posted manuscript. The separate JJK worldbuilding foundation and ability-reference documents retain their own PROVISIONAL/OPEN classifications where specified. A finalized chapter does not automatically turn a character's theory, rumor, or interpretation into objective fact.
 
 ## Audit — 2026-11-27
 
