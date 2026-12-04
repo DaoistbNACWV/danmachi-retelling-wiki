@@ -229,7 +229,7 @@ too.
 
 - At the time of this 2026-11-13 snapshot, Chapter 75 was the latest author-approved Arc 8 chapter recorded in the repository; this status was superseded on 2026-12-04.
 - Later manuscript files exist in `Manuscript/`: Chapter 76, “Relief,” is a draft; Chapter 77, “The Opposite of Despair,” is identified as a draft by its commit message. Their proposed events, Falna details, skills, spells, and identity developments are **not incorporated into this supported master continuity**.
-- Chapter 72 is also identified as a draft. Chapters 73–74 are present, but their files do not explicitly record approval status.
+- Historical note only: Chapter 72 was labelled a draft and Chapters 73–74 lacked approval markers at the time. All three are now finalized per the 2026-12-04 author confirmation.
 - Consult `05_MANUSCRIPT_INDEX_AND_GAPS.md` and `Wiki/Editorial-Status.md` for the separate manuscript-status record and open questions.
 
 
@@ -250,8 +250,8 @@ too.
 ## Arc 4 — Chapter Seventeen: “Hearth” [FINALIZED / LOCKED]
 
 - `Arc 4 - New Home/Chapter 17 - Hearth.md` was added at the author's request on 2026-11-14 and is now confirmed finalized/locked by the author.
-- The draft depicts Bell joining the Hestia Familia as its first member, moving into the abandoned church with Hestia, helping repair the basement, and receiving Hestia's Falna.
-- The draft's Level One status sheet lists age 14, Race “Human?”, S/999 in all five basic abilities, five skills, seven spells, and an extensive Development Ability list. These details are finalized chapter content. Preserve the values as depicted; do not infer additional mechanics beyond the chapter text.
+- The finalized Chapter 17 depicts Bell joining the Hestia Familia as its first member, moving into the abandoned church with Hestia, helping repair the basement, and receiving Hestia's Falna.
+- Chapter 17's finalized Level One status sheet lists age 14, Race “Human?”, S/999 in all five basic abilities, five skills, seven spells, and an extensive Development Ability list. These details are finalized chapter content. Preserve the values as depicted; do not infer additional mechanics beyond the chapter text.
 - The extensive Development Ability list at Level One appears to depart from the project's usual DanMachi reference framework, where Development Abilities normally emerge from Level 2 onward. Preserve as a proposed retelling exception, not a settled rule, until confirmed.
 
 
