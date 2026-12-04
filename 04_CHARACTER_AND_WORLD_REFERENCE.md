@@ -142,38 +142,38 @@ of Bell's later abilities.
 
 All posted chapter files in the repository are finalized/locked per [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md). The older draft labels in this reference are historical status notes and are superseded for the listed files. This reference has not yet been fully reconciled against every later chapter; do not mistake a stale character-sheet gap for a draft status. Use the finalized chapter itself for events and preserve unknown status-sheet values as [OPEN].
 
-## Later Arc 8 manuscript status — not incorporated into verified character facts
+## Later Arc 8 finalized chapters — details not yet fully integrated into this reference
 
-- Chapter 76, “Relief,” and Chapter 77, “The Opposite of Despair,” are later drafts, not approved continuity. They propose Hestia Familia registration and a first Hestia Falna blessing for Ein, but these details are not current verified character facts.
-- Do not use Chapter 77's Level One entry, Felicitas, Sancta Natura, Lux Aeterna, Lux Thyrsos, Lux Grail, or Eunoia as an approved status sheet. The draft supplies no exact numerical attributes and leaves mastery/limits unresolved.
-- Chapter 75 remains the latest author-approved Ein checkpoint recorded here: she has awakened after purification and reaffirmed her established relationship with Bell. Later recovery details remain open.
+- Chapters 76 and 77 are finalized manuscripts. They depict Ein's Hestia Familia registration and first Hestia Falna blessing; consult those chapters for the exact sequence and ability descriptions before updating this character reference.
+- Chapter 77's Level One entry, Felicitas, Sancta Natura, Lux Aeterna, Lux Thyrsos, Lux Grail, and Eunoia are finalized chapter content. The chapter supplies no exact numerical attributes and leaves mastery/limits unresolved; do not invent them.
+- Chapter 75 is the latest Ein checkpoint fully summarized in this reference (not the latest finalized manuscript): she has awakened after purification and reaffirmed her established relationship with Bell. Later recovery details remain open.
 - The two-Filvis identity/record relationship and the Chapter 76 Guild-registration proposal remain unresolved. See `05_MANUSCRIPT_INDEX_AND_GAPS.md` and `Wiki/Editorial-Status.md`.
 
 
-## Arc 8 — Fels / Senku Ishigami [CHAPTER 78 — AUTHOR-ACCEPTED DRAFT]
+## Arc 8 — Fels / Senku Ishigami [CHAPTER 78 — FINALIZED / LOCKED]
 
 - **Before restoration:** Fels, known as the Fool, is a gender-unaffiliated skeletal/wraith-like being. Use they/them/their pronouns while referring to Fels in this state.
 - **History recorded in Chapter 78:** Fels created the Philosopher's Stone and was punished by their god, Osiris, who stripped away their flesh and suppressed the knowledge connected to their original purpose. Fels had descended to the seventieth floor in this AU. The chapter names the related historical episode the “Seventieth-Floor Retreat”; its full history remains [OPEN].
 - **Restoration:** Bell restores Fels's missing physical body through a spell activated after being held with Chant Delay. The chapter describes reconstruction of the skeletal structure, muscles, connective tissues, blood vessels, nerves, and internal organs. The spell's name, precise mechanism, costs, and limits remain [OPEN].
-- **Spatial transit:** Bell transports himself and Ein from the laboratory to the Prayer Altar and later back to Hearth Manor through spatial displacement. The exact spell/ability name, mechanism, range, costs, and limits remain [OPEN]. This is a Chapter 78 draft demonstration, not a finalized ability specification.
+- **Spatial transit:** Bell transports himself and Ein from the laboratory to the Prayer Altar and later back to Hearth Manor through spatial displacement. The exact spell/ability name, mechanism, range, costs, and limits remain [OPEN]. This is a Chapter 78 finalized-chapter demonstration, not a complete ability specification.
 - **After restoration:** Fels remembers the name **Senku Ishigami**, his identity as a scientist/inventor, and his objective of developing a cure for Medusa-induced petrification. Use he/him for Senku after the identity and male body are restored; retain they/them when discussing Fels before restoration.
 - **Emotional response:** Senku experiences genuine tears and joy at regaining a body and remembering his purpose. He returns to his preserved laboratory to resume research.
 - **Crossover note:** Senku Ishigami is a *Dr. Stone* character incorporated into this DanMachi retelling by the author. His appearance and identity are chapter-specific crossover material, not DanMachi canon.
-- **Status:** Chapter 78 is an author-accepted draft, not yet marked finalized/locked. Do not invent Senku's current Level, Falna, Familia, skills, spells, combat ability, exact age, or future research results.
+- **Status:** Chapter 78 is finalized/locked per the author's 2026-12-04 confirmation. Do not invent Senku's current Level, Falna, Familia, skills, spells, combat ability, exact age, or future research results.
 
 
-## Arc 4 — Bell's first Hestia Falna [CHAPTER 17 REPOSITORY DRAFT ONLY]
+## Arc 4 — Bell's first Hestia Falna [CHAPTER 17 — FINALIZED / LOCKED]
 
 - Chapter Seventeen, “Hearth,” depicts Bell joining the Hestia Familia and receiving his first Falna from Hestia in the abandoned church.
 - The draft lists Bell as fourteen, Race “Human?”, Level One, with S/999 in STR, END, DEX, AGI, and MAG; skills Alchemy, Synthetase, Mana Control, Divination, and The Flow; and seven named spells.
 - It also lists a large number of Development Abilities at Level One. This is a proposed retelling exception to the usual Level 2+ framework and is not yet finalized/locked.
-- **Status:** Repository draft only. Do not use these numbers or abilities as confirmed current status outside the draft until the author confirms them.
+- **Status:** Finalized chapter. Use these values as established for the Chapter 17 scene; do not assume they remain Bell's current status in later chapters without checking subsequent updates.
 
 
-## Arc 8 Chapters 80–84 — manuscript-status note (2026-11-27; not approved character/world facts)
+## Arc 8 Chapters 80–84 — finalized chapter events (2026-12-04; character/world synthesis pending)
 
-- Chapters 80–84 are working drafts stored at the author's request. Their Melen, Leviathan-seal, and Kali-fleet events are not incorporated into verified character or world facts.
+- Chapters 80–84 are finalized manuscripts. Their Melen, Leviathan-seal, and Kali-fleet events are final chapter events; this reference has not yet fully synthesized every related world fact.
 - The author's 2026-11-23 correction establishes the naming convention used in Chapter 84's public scene: use “Filvis” when outside visitors are present; “Ein” remains the private name used in private scenes. This does not merge her with the Dionysus-associated Filvis or resolve the surname spelling conflict.
-- Chapters 80, 83, and 84 place Bell and Ein/Filvis in Melen within draft scenes. Treat this only as draft-scene location evidence, not an approved current-location update.
+- Chapters 80, 83, and 84 place Bell and Ein/Filvis in Melen within finalized scenes. Treat this as chapter-scene location evidence, not an assumption about the characters' current location after later chapters.
 - Chapter 79 is absent; the transition from Chapter 78's Hearth Manor endpoint to Chapter 80's Melen arrival remains unrecorded.
-- Chapters 80–84 establish no approved change to Bell's or Ein's Falna, Level, stats, skills, spells, equipment, injuries, or Familia status. Unknown fields remain [OPEN].
+- Chapters 80–84 establish no change to Bell's or Ein's Falna, Level, stats, skills, spells, equipment, injuries, or Familia status. Unknown fields remain [OPEN].
