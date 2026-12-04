@@ -2,7 +2,7 @@
 # MASTER COMMAND — ARC 8: CRESCENDO
 **Version:** 2.1 — Cross-Reference Edition  
 **Updated:** 2026-11-14  
-**Status:** Active portable operating command with source audit; Chapters 70–78 are now present in the repository manuscript archive. Chapter 78 is an author-accepted repository draft, not finalized/locked. Chapter 75 remains the latest explicitly author-approved chapter.  
+**Status:** Active portable operating command. All posted chapter files listed in [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md) are author-confirmed [FINALIZED / LOCKED] as of 2026-12-04. Chapter 92 is the latest numbered manuscript file currently listed in the register. This does not mean the fictional Arc 8 is complete or that all Arcs 1–8 chapters have been migrated individually.  
 **Purpose:** One file that loads the project rules, continuity safeguards, Arc 8 character gate, writing system, and current Arc 8 handoff.
 
 ---
