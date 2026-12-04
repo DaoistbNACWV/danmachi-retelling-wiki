@@ -225,45 +225,45 @@ too.
 - Chapter 75's Dungeon-corruption explanation is Bell's evidence-based conclusion, not a complete or omniscient explanation of the Dungeon's mechanism.
 
 
-## Manuscript-status note — 2026-11-13 (not a canon update)
+## Historical manuscript-status snapshot — 2026-11-13 (superseded by finalization register)
 
-- Chapter 75, “By My Words,” remains the latest author-approved Arc 8 chapter recorded in the repository.
+- At the time of this 2026-11-13 snapshot, Chapter 75 was the latest author-approved Arc 8 chapter recorded in the repository; this status was superseded on 2026-12-04.
 - Later manuscript files exist in `Manuscript/`: Chapter 76, “Relief,” is a draft; Chapter 77, “The Opposite of Despair,” is identified as a draft by its commit message. Their proposed events, Falna details, skills, spells, and identity developments are **not incorporated into this supported master continuity**.
 - Chapter 72 is also identified as a draft. Chapters 73–74 are present, but their files do not explicitly record approval status.
 - Consult `05_MANUSCRIPT_INDEX_AND_GAPS.md` and `Wiki/Editorial-Status.md` for the separate manuscript-status record and open questions.
 
 
-## Arc 8 Chapter Seventy-Eight — “The Fool” [DRAFT COMPLETE — AUTHOR-ACCEPTED FOR REPOSITORY; NOT FINALIZED / LOCKED]
+## Arc 8 Chapter Seventy-Eight — “The Fool” [FINALIZED / LOCKED]
 
 - **Manuscript:** `Manuscript/Chapter 078 - The Fool.md`.
 - Bell is fourteen during this chapter. Approximately one week has passed since he asked Uranus for permission to use Arcanum for Ein's purification.
 - Bell visits the Prayer Altar with Ein, introduces her to Uranus as his girlfriend, and spends several hours speaking with his grandfather. Bell reiterates that he intends to visit again; this fulfils the promise associated with the purification process.
 - Bell brings a restorative spell as a gift for Fels. The spell is prepared and held through Chant Delay, then activated to reconstruct Fels's missing body, including the skeletal, muscular, tissue, nervous, circulatory, and organ systems. The spell's formal name, exact mechanics, costs, and limitations remain [OPEN].
-- Bell also uses spatial displacement to transport himself and Ein from the laboratory to the Prayer Altar and later back to Hearth Manor. This is demonstrated in the author-accepted draft; the spell/ability name, mechanism, range, costs, and limits remain [OPEN].
+- Bell also uses spatial displacement to transport himself and Ein from the laboratory to the Prayer Altar and later back to Hearth Manor. This is demonstrated in the finalized chapter; the spell/ability name, mechanism, range, costs, and limits remain [OPEN].
 - Before restoration, Fels is treated with they/them pronouns and is not affiliated with a gender. After restoration and the return of their identity, the chapter uses he/him for the man who remembers the name **Senku Ishigami**.
 - Senku remembers being a scientist, inventor, and researcher. He recalls that his objective was to develop a cure for the petrification caused by Medusa, and that Osiris's punishment removed his flesh and suppressed the knowledge associated with that purpose. Treat the recovered memories and Osiris connection as chapter-specific retelling material, not DanMachi canon.
 - The chapter establishes that Fels descended to the seventieth floor in this AU. The chapter calls the expedition and retreat the **Seventieth-Floor Retreat**; this is a newly introduced historical event, not an independently verified canon event.
 - Senku returns to his preserved laboratory to resume research. Bell and Ein return to Hearth Manor.
-- This chapter is stored as an author-accepted draft. Do not label it finalized/locked unless the author explicitly confirms finalization. The historical event's wider participants, date, causes, and consequences remain [OPEN].
+- This chapter is finalized/locked per the author's 2026-12-04 confirmation. The historical event's wider participants, date, causes, and consequences remain [OPEN].
 
 
-## Arc 4 — Chapter Seventeen repository draft (not a canon update)
+## Arc 4 — Chapter Seventeen: “Hearth” [FINALIZED / LOCKED]
 
-- `Arc 4 - New Home/Chapter 17 - Hearth.md` was added at the author's request on 2026-11-14 as a repository draft, not finalized/locked.
+- `Arc 4 - New Home/Chapter 17 - Hearth.md` was added at the author's request on 2026-11-14 and is now confirmed finalized/locked by the author.
 - The draft depicts Bell joining the Hestia Familia as its first member, moving into the abandoned church with Hestia, helping repair the basement, and receiving Hestia's Falna.
-- The draft's Level One status sheet lists age 14, Race “Human?”, S/999 in all five basic abilities, five skills, seven spells, and an extensive Development Ability list. These details remain draft-only pending author confirmation; do not promote them to supported master continuity or assume their mechanics beyond the chapter text.
+- The draft's Level One status sheet lists age 14, Race “Human?”, S/999 in all five basic abilities, five skills, seven spells, and an extensive Development Ability list. These details are finalized chapter content. Preserve the values as depicted; do not infer additional mechanics beyond the chapter text.
 - The extensive Development Ability list at Level One appears to depart from the project's usual DanMachi reference framework, where Development Abilities normally emerge from Level 2 onward. Preserve as a proposed retelling exception, not a settled rule, until confirmed.
 
 
-## Manuscript-status update — 2026-11-27 (not a canon update)
+## Historical manuscript-status snapshot — 2026-11-27 (superseded by finalization register)
 
-- Chapters 80–84 are present in `Manuscript/` as working drafts stored at the author's request. Their events are not added to approved master continuity and do not supersede Chapter 75 as the latest explicitly author-approved Arc 8 chapter.
-- Chapter 79 is absent from the current `main` branch. Do not infer its contents or bridge the Chapter 78-to-80 transition.
+- Chapters 80–84 were present as working drafts at the time of this historical snapshot. They are now finalized/locked per the 2026-12-04 author confirmation.
+- Chapter 79 was absent at the time of this historical snapshot; it has since been added and finalized. It bridges Chapter 78 to Chapter 80.
 - Chapter 84 follows the author's explicit public/private naming direction: “Filvis” is used in the public scene with outside visitors, while “Ein” remains the private name used in private scenes. This does not resolve the Dionysus-associated Filvis record or the Chalia/Challia spelling conflict.
-- Chapters 80–84 introduce draft-only Melen/coastline activity, the Loki Familia's Leviathan-seal inspection, and a Kali-led fleet approaching Melen. Do not treat the fleet's purpose, the seal's broader history, or these events as approved continuity.
+- Chapters 80–84 establish finalized Melen/coastline activity, the Loki Familia's Leviathan-seal inspection, and a Kali-led fleet approaching Melen. Do not treat the fleet's purpose, the seal's broader history, or these events as approved continuity.
 
 
-## Arc 8 — Chapter Seventy-Nine: “Leads” [DRAFT COMPLETE — NOT FINALIZED / LOCKED]
+## Arc 8 — Chapter Seventy-Nine: “Leads” [FINALIZED / LOCKED]
 
 - **Manuscript:** `Manuscript/Chapter 079 - Leads.md`.
 - Finn's investigation into the insect-type monsters narrows to Melen. Reports of unusual maritime activity and strange magic stones washing ashore are leads, not confirmed explanations.
@@ -275,4 +275,4 @@ too.
 - Ein tells Bell that she has connections to the original Filvis and warns him of an incoming shipment of insect-type monsters. Bell trusts her report and decides to investigate Melen after preparing.
 - **Identity boundary:** Ein and the original Filvis remain distinct. No identity merger is established.
 - **Chronology bridge:** Chapter 79 links Chapter 78's Hearth Manor sequence to Chapter 80's arrival in Melen. Exact dates and travel duration remain [OPEN].
-- **Status:** Draft complete; stored at the author's request; not finalized/locked. Do not promote its new events into approved master continuity until author finalization.
+- **Status:** Finalized/locked per the author's 2026-12-04 confirmation. Exact dates and travel duration remain [OPEN].
