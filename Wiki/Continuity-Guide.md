@@ -41,7 +41,7 @@ A label describes the **status of a claim**, not how interesting or likely it se
 
 ### Separate manuscript-status markers
 
-Manuscript approval is a separate dimension from continuity evidence. Where applicable, preserve source markers such as `[DRAFT]`, `[DRAFT COMPLETE]`, and `[AUTHOR-APPROVED]` (or an explicit finalized/locked designation). A completed draft is not automatically author-approved, and an author-approved chapter does not make every theory spoken by a character an objective fact. Do not collapse these manuscript markers into the continuity labels above.
+Manuscript approval is a separate dimension from continuity evidence. Preserve old `[DRAFT]` and `[DRAFT COMPLETE]` labels only as historical provenance where relevant; the author-confirmed Finalization Register governs the posted chapter files. A finalized chapter does not make every theory spoken by a character an objective fact. Do not collapse manuscript status into continuity labels.
 
 ## 3. Article rules
 
@@ -52,7 +52,7 @@ Manuscript approval is a separate dimension from continuity evidence. Where appl
 - Do not invent ages, dates, levels, Falna values, skills, spells, equipment, injuries, affiliations, relationships, motives, or outcomes.
 - Do not let a character know information they did not witness or receive.
 - Do not promote assistant-generated suggestions or drafts into established continuity without author approval.
-- When a source is missing, mark the field `[OPEN]` and identify what source is needed.
+- When a source is missing, mark the field `[OPEN]` and identify what source is needed. Preserve the author's intentional minor mistakes and inconsistencies; do not normalize them or flag them as defects.
 
 ## 4. Chapter status and continuity status
 
