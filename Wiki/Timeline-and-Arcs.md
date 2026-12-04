@@ -80,3 +80,23 @@ New chapters from Chapter 71 onward are stored in `Manuscript/`. Keep verified h
 - [05_MANUSCRIPT_INDEX_AND_GAPS.md](../05_MANUSCRIPT_INDEX_AND_GAPS.md)
 - [ARC_1_TO_8_MIGRATION_STATUS.md](../ARC_1_TO_8_MIGRATION_STATUS.md)
 - [02_MASTER_CONTINUITY.md](../02_MASTER_CONTINUITY.md)
+
+
+## Jujutsu Kaisen crossover — Chapters 87–92 [PROVISIONAL MANUSCRIPT SEQUENCE]
+
+This sequence is a navigation aid to repository manuscripts, not a finalized continuity checkpoint. Chapter approval and continuity status remain separate.
+
+- **Chapter 87 — “We Meet Again” [WORKING DRAFT]:** Bell reconnects with Astra in an intermediate region between worlds. Astra explains that restrictions currently prevent Bell's return to the prior world.
+- **Chapter 88 — “Gojo Toki” [WORKING DRAFT]:** Toki is four years old and is described as remembering his prior identity as Bell/Chronos, with some memories fragmented. The chapter introduces his parents, Gojo Gin and Gojo Haku, and the Gojo clan's jujutsu background.
+- **Chapter 89 — “Awakening” [APPROVAL STATUS OPEN]:** Toki is five and undergoes a Gojo-clan appraisal of his innate cursed technique. The chapter's “awakening” is the technique appraisal; it does not explicitly settle the timing of his prior-life memory return.
+- **Chapter 90 — “The Prodigy” [APPROVAL STATUS OPEN]:** One week after his fifth birthday, Toki tests an application that suspends moving objects and releases accumulated momentum/energy. The ten-second limit is stated for the experiment described in this chapter; broader limits remain unverified.
+- **Chapter 91 — “Uncle Gojo” [WORKING DRAFT]:** Following the Star Plasma Vessel mission, Satoru visits Toki. They discuss RCT, and Toki tests Eternity against Satoru's Infinity. This interaction is supported as a scene in the draft, not a universal defense-bypass rule.
+- **Chapter 92 — “Limits” [APPROVAL STATUS OPEN]:** Toki discovers the application named The World, described as imposing temporal stagnation on himself while Eternity preserves his ability to act. Detailed limits and final approval remain open.
+- **[CONFLICT] Memory-return timing:** The established author premise says Toki's prior-life memories return at awakening age five, while Chapter 88 already depicts those memories in four-year-old Toki. Preserve the manuscript and record pending author clarification; do not silently rewrite or choose one version.
+- The separate JJK foundation, Gojo Toki ability references, Naoya Zenin profile, and Made in Heaven development file are provisional/reference documents. They are not substitutes for finalized manuscript evidence.
+- Chapter 93 is absent from the inspected `Manuscript/` tree. The current numbered manuscript endpoint is Chapter 92; Chapter 90's existing filename is `Chapter-90-The-Prodigy.md` and is intentionally left unchanged.
+
+## Source and approval cautions
+
+- The latest explicitly author-approved Arc 8 chapter remains Chapter 75 in the reviewed project references. Do not treat the JJK crossover drafts as approval of intervening DanMachi chapters.
+- The JJK worldbuilding foundation labels itself provisional and separates JJK canon from crossover proposals. Its factual JJK-canon summaries need more precise manga/official source pointers before the wiki treats every detail as independently verified.
