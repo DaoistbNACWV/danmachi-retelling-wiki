@@ -55,7 +55,7 @@ was assembled.
 3.  Preserve chapter numbering, titles, formatting, and endings.
 4.  Resolve duplicate versions by checking timestamps and user approval,
     not by choosing the newest file blindly.
-5.  Keep drafts separate from finalized chapters.
+5. Keep genuinely unapproved drafts and provisional reference documents separate from finalized chapters. The author-confirmed register governs all posted chapter files.
 6.  Add a table of contents and arc separators.
 7.  Run a duplicate/missing-chapter audit.
 8.  Only then label the compilation
@@ -93,7 +93,7 @@ overwrite a user-approved finalized chapter with a draft.
 - `Arc 8 - Crescendo/Chapter 67 - My Hero.md` — Chapter Sixty-Seven, "My Hero." Bell spars with Ais using Crimson Order, a rapier originally forged as a gift for Astrea. Bell recognizes Ais's inherited Waldstein swordsmanship, demonstrates a more refined application, and the spar escalates through Ariel and Ais's black wind. Bell ends the fight with Dispel, then speaks with Ais about strength, self-understanding, and being a hero.
 - `Arc 8 - Crescendo/Chapter 69 - The Trap.md` — Chapter Sixty-Nine, "The Trap." Added as a standalone narrative featuring Bell Cranel and Ein/Filvis Chalia. Its chapter record explicitly states that the encounter is not automatically binding continuity for later Arc 8 chapters unless the author confirms it.
 - These individual chapter files do not make the repository a complete Arc 8 or Arcs 1--8 manuscript compilation.
-- `Manuscript/Chapter 072 - Purification.md` — Chapter Seventy-Two, "Purification." Draft chapter: Bell begins investigating Ein's purification and the ethical risks of eugenics; Filvis secretly moves against Dionysus; Dionysus faces pressure from the Council of the Dark Factions; and the Black Hand is introduced with its leader deliberately unnamed. Project: Succession is foreshadowed. Treat the chapter's new details as provisional pending author review.
+- `Manuscript/Chapter 072 - Purification.md` — Chapter Seventy-Two, "Purification." Finalized chapter: Bell begins investigating Ein's purification and the ethical risks of eugenics; Filvis secretly moves against Dionysus; Dionysus faces pressure from the Council of the Dark Factions; and the Black Hand is introduced with its leader deliberately unnamed. Project: Succession is foreshadowed. Treat the chapter's new details as provisional pending author review.
 - `Manuscript/Chapter 073 - Test One.md` — Chapter Seventy-Three, "Test One." Bell begins the first controlled procedure to extract Ein's corruption, successfully removing a substantial portion while discovering that the remaining concentrations are dangerously integrated with vital structures.
 - `Manuscript/Chapter 074 - Test - Permission to Use Arcanum.md` — Chapter Seventy-Four, "Test: Permission to Use Arcanum." Bell rejects cloning Ein as a solution, weighs high-tier cleansing magic against controlled arcanum use, theorizes that Fluctuation is residual arcanum, and obtains Uranus's authorization to use arcanum for the purification procedure. The next planned stage is preparation for Test Two; success is not yet established.
 
@@ -122,14 +122,14 @@ overwrite a user-approved finalized chapter with a draft.
 
 ## Arc 8 — Chapter Seventy-Seven status [FINALIZED / LOCKED]
 
-- `Manuscript/Chapter 077 - The Opposite of Despair.md` — Chapter Seventy-Seven, “The Opposite of Despair.” **[FINALIZED / LOCKED]** Added on 2026-11-13; the original add-commit message historically identified it as a draft; that provenance is superseded by the author's 2026-12-04 finalization confirmation.
+- `Manuscript/Chapter 077 - The Opposite of Despair.md` — Chapter Seventy-Seven, “The Opposite of Despair.” **[FINALIZED / LOCKED]** Added on 2026-11-13; its original add-commit message historically identified it as a draft, superseded by the author's 2026-12-04 finalization confirmation.
 - The chapter follows Chapter 76, “Relief.” It opens with Bell, Ein, and Hestia returning to the Hearth Manor after the proposed Guild registration, then depicts Hestia bestowing Ein's first Falna.
 - **Chapter-established status details:** Level One; three skills — Felicitas, Sancta Natura, and Lux Aeterna; three spells — Lux Thyrsos, Lux Grail, and Eunoia. The chapter does not grant Development Abilities or equipment. Elysium remains Bell's provisional theory, not a fourth skill or unlocked domain.
 - **Demonstrations in the chapter:** the three skills are tested; Lux Grail and Lux Thyrsos receive initial successful castings; Eunoia achieves only an incomplete manifestation with rapidly increasing Mind consumption and successful voluntary dismissal. Sol Invictus, Aegis of Heaven, and Symphonia are not mastered.
-- The chapter distinguishes Ein (private name; public identity “Filvis” in the preceding draft) from the separate Filvis associated with Dionysus. Their connection and identity-record relationship remain unresolved; do not merge them.
+- The chapter distinguishes Ein (private name; public identity “Filvis” in the preceding chapter) from the separate Filvis associated with Dionysus. Their connection and identity-record relationship remain unresolved; do not merge them.
 - **Dependency / approval caution:** Chapter 77 relies on Chapter 76's proposed Guild registration and Hestia Familia membership. Both chapters remain drafts; their new events, status details, and abilities must not be promoted to approved continuity before author approval.
 - The production note reports approximately 7,500–8,000 words. A word-token count of the current narrative body is approximately 10,014 (excluding the production note); verify the intended count during draft review.
-- **[OPEN]** Draft/concept alignment: The Chapter 77 Falna readout describes Felicitas as magical and physical reinforcement, while the standalone provisional concept explicitly calls out increased magical output. Confirm whether the physical reinforcement is an intended extension. Keep Lux Aeterna's scope consistent with the concept's safeguard that it does not turn every spell into a healing spell.
+- **[OPEN]** Chapter/reference alignment: The Chapter 77 Falna readout describes Felicitas as magical and physical reinforcement, while the standalone provisional concept explicitly calls out increased magical output. Confirm whether the physical reinforcement is an intended extension. Keep Lux Aeterna's scope consistent with the concept's safeguard that it does not turn every spell into a healing spell.
 - **[OPEN]** Spell casting: The provisional concept calls Lux Thyrsos and Lux Grail short-chant spells, but Chapter 77's first castings do not establish chant text or activation requirements. Confirm whether the chants were omitted or the spells are intended to be chantless.
 
 
@@ -157,7 +157,7 @@ overwrite a user-approved finalized chapter with a draft.
 - Bell joins the newly established Hestia Familia. He and Hestia visit the abandoned church, inspect and repair its basement living space, and Hestia gives Bell her Falna.
 - The chapter depicts Hestia perceiving Bell's soul as profoundly unusual and records a Level One Falna sheet with S/999 in all five basic abilities, five skills, seven spells, and a broad set of Development Abilities.
 - **Continuity caution:** These Falna values and ability lists are preserved from the submitted draft but are not yet finalized/locked. The project's DanMachi reference framework normally treats Development Abilities as Level 2+ developments; the Chapter 17 Level One list therefore requires explicit confirmation as a retelling exception if retained. Skill/spell descriptions are draft glosses, not verified mechanical limits.
-- This is an author-requested repository draft, not a finalized chapter or approved master-continuity update. Do not silently promote its detailed Falna sheet to locked continuity.
+- This is a finalized chapter per the author's confirmation. Its detailed Falna sheet is established for the Chapter 17 scene; do not assume it remains Bell's current status in later chapters without checking subsequent updates.
 
 ## Arc 1 — Chapter Three revised passage [FINALIZED / LOCKED]
 
@@ -208,7 +208,7 @@ overwrite a user-approved finalized chapter with a draft.
 
 ## Arc 8 — Chapter Seventy-Nine: “Leads” [FINALIZED / LOCKED]
 
-- `Manuscript/Chapter 079 - Leads.md` — Chapter Seventy-Nine, “Leads.” Added on 2026-11-29 as a working draft. This entry supersedes the earlier 2026-11-27 note that Chapter 79 was absent.
+- `Manuscript/Chapter 079 - Leads.md` — Chapter Seventy-Nine, “Leads.” Added on 2026-11-29; finalized/locked per the author's 2026-12-04 confirmation. This entry supersedes the earlier 2026-11-27 note that Chapter 79 was absent.
 - From Finn's Loki Familia point of view, the investigation into the insect-type monsters narrows to Melen. Informants report unusual maritime activity and strange magic stones washing ashore. Finn suspects the sewage network may be used to transport the creatures, but neither the route nor the operation's purpose is confirmed.
 - Loki proposes that the female members travel to Melen while the male members guard Twilight Manor. Finn accepts preparations despite his reservations.
 - Ais, Alicia, and Lefiya privately discuss their postponed plan to ask Bell on a date. The scene includes Ais's damaged Durandal, her stated finances, and her purchase of 36,000 fried potato balls for 1.8 million valis; the seller's debt and the potatoes' Rakian origin are details Ais reports.
@@ -216,7 +216,7 @@ overwrite a user-approved finalized chapter with a draft.
 - A ship carrying Amazonesses is travelling toward Melen. Its occupants' precise identities, affiliation, purpose, and relationship to other approaching groups remain unresolved.
 - Ein tells Bell that she has connections to the original Filvis and relays a warning about a shipment of insect-type monsters heading to Melen. Bell trusts her report and decides to investigate after preparing. He has not yet arrived in Melen in this chapter.
 - Preserve the distinction between Ein and the original Filvis. Do not merge their identities.
-- This chapter bridges Chapter 78's Hearth Manor sequence and the existing Chapter 80 Melen-arrival draft. Exact dates, travel duration, and the complete chronology remain [OPEN].
+- This chapter bridges Chapter 78's Hearth Manor sequence and Chapter 80's Melen-arrival sequence. Exact dates, travel duration, and the complete chronology remain [OPEN].
 - **Status:** Finalized/locked per the author's 2026-12-04 confirmation. Its events are established chapter content; the route, responsible party, purpose, and exact chronology remain open where the chapter leaves them unresolved.
 
 
@@ -232,7 +232,7 @@ overwrite a user-approved finalized chapter with a draft.
 ## Jujutsu Kaisen crossover — Chapters Eighty-Nine and Ninety [FINALIZED / LOCKED]
 
 - `Manuscript/Chapter 089 - Awakening.md` — Chapter Eighty-Nine, “Awakening.” The five-year-old Toki undergoes a Gojo-clan appraisal. The chapter establishes the manifestation and examination of his innate cursed technique, identified in the surrounding sequence as Time Manipulation. The ceremony and technique discovery are manuscript events; no explicit finalized/author-approved marker was found in the chapter or its add/index commits.
-- `Manuscript/Chapter-90-The-Prodigy.md` — Chapter Ninety, “The Prodigy.” One week after Toki's fifth birthday, he tests an application that suspends moving objects and releases them with accumulated momentum/energy. The draft describes a ten-second upper limit for this experiment and demonstrates a projectile test. Treat these as chapter-specific working mechanics, not finalized universal limits, until approval is recorded.
+- `Manuscript/Chapter-90-The-Prodigy.md` — Chapter Ninety, “The Prodigy.” One week after Toki's fifth birthday, he tests an application that suspends moving objects and releases them with accumulated momentum/energy. The chapter describes a ten-second upper limit for this experiment and demonstrates a projectile test. Treat these as chapter-specific working mechanics, not finalized universal limits, until approval is recorded.
 - **[CONFLICT] Memory-return age:** Chapter 88 describes four-year-old Toki as already remembering Bell/Chronos, while the established author premise places the return of those memories at the awakening age of five. Chapter 89's “Awakening” is the innate-technique appraisal; it does not explicitly resolve the memory-return timing. Preserve both source records and request author resolution; do not rewrite either chapter or assume the title resolves the conflict.
 
 ## Jujutsu Kaisen crossover — Chapter Ninety-Two [FINALIZED / LOCKED]
@@ -244,6 +244,6 @@ overwrite a user-approved finalized chapter with a draft.
 ## Crossover manuscript sequence — current repository endpoint
 
 - The current JJK crossover sequence in `Manuscript/` includes Chapters 087–092, with Chapter 90 stored as `Chapter-90-The-Prodigy.md` and Chapter 91 as `Chapter 091 - Uncle Gojo.md`. Preserve these existing filenames; do not normalize or renumber them automatically.
-- Chapter 91's add/index record marks it as a working draft. It depicts Satoru visiting Toki after the Star Plasma Vessel mission, discussing Reverse Cursed Technique, and testing Toki's Eternity against Infinity. Its claims remain draft-scoped.
+- Chapter 91's add/index record historically marked it as a working draft; the author finalized it on 2026-12-04. It depicts Satoru visiting Toki after the Star Plasma Vessel mission, discussing Reverse Cursed Technique, and testing Toki's Eternity against Infinity. Its claims remain draft-scoped.
 - The latest numbered manuscript file presently verified is Chapter 92. Chapter 93 is not present in the inspected `Manuscript/` tree.
 - The crossover transition is finalized manuscript content. Use the manuscript for events and the JJK foundation for provisional mechanics not yet established in the chapters.
