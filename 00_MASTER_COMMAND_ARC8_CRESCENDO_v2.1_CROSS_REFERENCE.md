@@ -220,7 +220,7 @@ This is a compact continuity index, not a substitute for finalized chapter prose
 
 # 4. ARC 8 — CRESCENDO: ACTIVE HANDOFF
 
-**Arc 8 is the active arc.** The repository now contains manuscript work through Chapter 78. Chapter 78, “The Fool,” is an author-accepted repository draft, not finalized/locked. Chapters 76–77 also remain drafts. Chapter 75 is still the latest explicitly author-approved chapter. Use the actual manuscript files and status ledger for scene-level continuity; do not treat the newest file as automatically finalized.
+**Arc 8 is the active arc.** The repository's posted chapter files through Chapter 92 are finalized/locked by author confirmation dated 2026-12-04. Consult `Manuscript/FINALIZATION-REGISTER.md` for the exact inventory. Use the actual finalized manuscript files for scene-level continuity; do not treat theories or character-reported information as objective fact without support.
 
 ## 4.1 Arc 8 active character gate — HARD RULE
 
@@ -393,17 +393,12 @@ Do not flatten Karina into a generic opponent or erase the emotional aftermath.
 - This is an original AU development, not canon.
 - Chapter 69 is a historical checkpoint, not the latest working chapter. Consult the later Chapter 70–78 manuscript files for subsequent events. Do not infer that Chapter 69's draft status or unresolved details were automatically finalized.
 
-## 4.12 Current Arc 8 manuscript checkpoint
+## 4.12 Current Arc 8 manuscript checkpoint — superseded status snapshot
 
-**Latest manuscript present:** Chapter 78 — “The Fool” — `[DRAFT COMPLETE — AUTHOR-ACCEPTED FOR REPOSITORY; NOT FINALIZED / LOCKED]`, stored in `Manuscript/` on 2026-11-14.  
-**Latest author-approved chapter:** Chapter 75 — “By My Words” — `[CANON — AUTHOR-APPROVED]`.  
-**Chapter 76:** “Relief” — `[DRAFT]`; the Guild registration and public-identity details remain unapproved.  
-**Chapter 77:** “The Opposite of Despair” — `[DRAFT]`; it continues the Chapter 76 draft and its new Falna/ability details remain draft-only. The chapter file has no top-of-file draft banner; its Git commit message identifies it as a draft.  
-**Chapter 78:** “The Fool” — author-accepted for repository storage, but not marked finalized/locked. It restores Fels and introduces the recovered identity Senku Ishigami, the Medusa-petrification cure objective, and the AU Seventieth-Floor Retreat. The spell's exact mechanics and the historical event's wider details remain open.  
-**Next likely writing position:** Chapter 79, subject to the author's decision about whether Chapters 76–78 need revision or finalization.  
+**Historical snapshot (2026-11-14):** The status labels in this subsection record what was known at that time and are superseded by the 2026-12-04 [Manuscript Finalization Register](Manuscript/FINALIZATION-REGISTER.md). All posted chapter files are now finalized/locked. The latest numbered manuscript is Chapter 92, “Limits.” Chapter 93 is not present in the inspected tree.  
 **Arc ending:** `[OPEN — NOT CONFIRMED]`.
 
-The Chapter 75 approval remains the latest approved Arc 8 manuscript checkpoint. Do not promote Chapter 76, 77, or 78 material into locked continuity merely because the files are present on `main`.
+This historical status snapshot is superseded by the author's 2026-12-04 finalization confirmation. Use the finalization register for chapter approval status; continue to distinguish finalized prose from objective world facts, character beliefs, and unresolved mechanics.
 
 ---
 
@@ -838,7 +833,7 @@ The assistant must:
 9. Run the final continuity and character-gate scan.
 10. Continue only when the user gives the next task.
 
-**Current working position:** Arc 8 — Crescendo; latest manuscript stored is Chapter 78, “The Fool.” Chapter 78 is an author-accepted repository draft, not finalized/locked. Chapter 75 remains the latest explicitly author-approved chapter. Do not assume Arc 8 has ended. The next chapter number is 79 unless the author revises the sequence.
+**Current working position:** The latest numbered posted manuscript is Chapter 92, “Limits,” and all posted chapter files listed in the finalization register are finalized/locked. Chapter 93 is not present in the inspected tree. Do not assume Arc 8 has ended or invent a missing chapter.
 
 **END OF MASTER COMMAND — VERSION 2.1 (CROSS-REFERENCE EDITION)**
 
@@ -914,12 +909,12 @@ These are not necessarily wrong. They are **not independently corroborated by S1
 ## 13.4 Corrections and caution notes for this edition
 
 1. **Arc 8 ending:** No supplied reference file confirms that Arc 8 has ended. Treat it as active/open.
-2. **Chapter 69:** This is a historical Arc 8 checkpoint, not the latest working draft. Later manuscript files through Chapter 78 are present. Chapter 78 is author-accepted for repository storage but is not marked finalized/locked; Chapter 75 remains the latest explicitly author-approved chapter.
+2. **Chapter 69:** This is a historical Arc 8 checkpoint, not the latest manuscript. Later posted manuscript files through Chapter 92 are present and finalized/locked per the 2026-12-04 register.
 3. **Arc 8 character gate:** The TRUE/FALSE roster is directly supported by S3. Do not broaden it to additional characters without the actual Master Character List or a user instruction.
 4. **Arc 3:** Chapters 13–16 are supported checkpoints, not proof that the entire Arc 3 manuscript is present.
 5. **Arc 1, 2, 4, 5, 6, and 7:** The current references do not provide complete chapter-by-chapter prose or complete event ledgers.
 6. **Manuscript index:** S5 does not list the chapter PDF names, chapter 32/33 numbering issue, or the detailed PDF extraction issues recorded in the previous v2.0 edition. Those details should be treated as prior-context claims until checked against the actual manuscript files.
-7. **Do not silently upgrade status:** A chapter described as drafted, completed, or discussed is not automatically `[FINALIZED / LOCKED]`.
+7. **Finalization authority:** The author's 2026-12-04 confirmation and `Manuscript/FINALIZATION-REGISTER.md` mark all listed posted chapter files `[FINALIZED / LOCKED]`. Do not infer finalization for files not listed there.
 8. **Keep the originals:** This edition is a consolidation and review aid. It does not modify the five original Project source files.
 
 ## 13.5 Author cross-check checklist
