@@ -155,15 +155,15 @@ the finalized prose.
 - Next-story handoff: Ein is awake and no longer under suspended animation; immediate corruption danger is resolved. Further physical recovery and investigation into the Dungeon's corruption ability remain open.
 
 
-## Later Arc 8 manuscript files — status only, not approved checkpoints
+## Later Arc 8 finalized manuscript chapters — checkpoint summaries
 
-- **Chapter 76 — “Relief” [DRAFT]:** present in `Manuscript/`; not a finalized checkpoint.
-- **Chapter 77 — “The Opposite of Despair” [DRAFT]:** present in `Manuscript/`; the commit message identifies it as a draft. Its proposed Hestia blessing, Falna, skills, spells, and other new details are not approved checkpoint facts.
-- Chapter 75 remains the latest author-approved Arc 8 checkpoint in this file. Chapter 72 is also a draft; Chapters 73–74 have no explicit approval marker in their current files.
-- See `05_MANUSCRIPT_INDEX_AND_GAPS.md` and `Wiki/Editorial-Status.md`. Do not promote later draft material into this checkpoint index without author approval.
+- **Chapter 76 — “Relief” [FINALIZED / LOCKED]:** present in `Manuscript/`; finalized manuscript.
+- **Chapter 77 — “The Opposite of Despair” [FINALIZED / LOCKED]:** present in `Manuscript/`; finalized manuscript. Its Hestia blessing, Falna, skills, spells, and other new details are established chapter events; unresolved mechanics and mastery boundaries remain open.
+- The 2026-12-04 author confirmation finalizes all posted chapter files, including Chapters 72–77. The checkpoint summaries in this file have not yet been expanded to cover every later chapter.
+- See `05_MANUSCRIPT_INDEX_AND_GAPS.md` and `Wiki/Editorial-Status.md`. Use the finalized manuscripts as the authority when expanding these checkpoint summaries.
 
 
-## Arc 8 Chapter 78 — “The Fool” [DRAFT COMPLETE — AUTHOR-ACCEPTED FOR REPOSITORY; NOT FINALIZED / LOCKED]
+## Arc 8 Chapter 78 — “The Fool” [FINALIZED / LOCKED]
 
 - Approximately one week after Bell asks Uranus for permission to use Arcanum for Ein's purification, Bell returns to the Prayer Altar with Ein and introduces her to Uranus as his girlfriend.
 - Bell uses spatial displacement to bring Ein from the laboratory to the Prayer Altar and later return with her to Hearth Manor. The exact spell/ability name, mechanism, range, costs, and limits remain [OPEN].
@@ -174,29 +174,29 @@ the finalized prose.
 - Senku remembers his scientific identity and his former goal of developing a cure for Medusa-induced petrification. The chapter connects the loss of his flesh and suppressed knowledge to Osiris's punishment.
 - Uranus reveals that Fels once descended to the seventieth floor. The chapter names the associated AU historical episode the “Seventieth-Floor Retreat”; its wider history remains [OPEN].
 - Senku returns to his preserved laboratory to resume research. Bell and Ein return to Hearth Manor.
-- **Status:** Author-accepted repository draft; not marked finalized/locked. The wider historical record, restoration spell mechanics, and Senku's future research outcomes remain open.
+- **Status:** Finalized manuscript. The wider historical record, restoration spell mechanics, and Senku's future research outcomes remain open.
 
 
-## Arc 4 — Chapter Seventeen: “Hearth” [REPOSITORY DRAFT — NOT FINALIZED / LOCKED]
+## Arc 4 — Chapter Seventeen: “Hearth” [FINALIZED / LOCKED]
 
 - **Manuscript:** `Arc 4 - New Home/Chapter 17 - Hearth.md`.
 - Bell joins the Hestia Familia as its first member. Hestia brings him to the abandoned church; its basement can accommodate three people. Bell reminisces about his former hideout, then cleans and repairs the living space with Hestia.
 - Hestia performs Bell's first Falna blessing. She perceives his soul as deeply unusual and unsettling.
 - The draft lists Bell as fourteen, Race “Human?”, Level One, with S/999 in STR, END, DEX, AGI, and MAG; five skills; seven spells; and numerous Development Abilities.
-- **Status:** Author-requested repository draft only. The detailed Falna values, skills, spells, Development Abilities, and their mechanics are not finalized/locked. The broad Level One Development Ability list is an apparent exception to the usual canon framework and requires author confirmation. Do not treat this entry as an approved status ledger until confirmed.
+- **Status:** Finalized manuscript. The detailed Falna values, skills, spells, Development Abilities, and their mechanics are established as depicted in this chapter. The broad Level One Development Ability list is an apparent exception to the usual canon framework and requires author confirmation. Do not treat this entry as an approved status ledger until confirmed.
 
 
-## Arc 8 Chapters 80–84 — working manuscript status only [DRAFT; NOT APPROVED CHECKPOINTS]
+## Arc 8 Chapters 80–84 — finalized manuscript chapter summaries
 
-- Chapters 80–84 are present in `Manuscript/` as working drafts stored at the author's request. They are not finalized/locked and are not approved continuity checkpoints.
+- Chapters 80–84 are finalized posted manuscripts. Their events are final chapter content; character theories, unverified reports, and unresolved motives remain qualified as written.
 - Chapter 80 depicts Bell and Ein arriving in Melen and establishing a campsite; Chapter 81 depicts the Loki Familia expedition travelling to Melen; Chapter 82 depicts Kali's fleet approaching Melen; Chapter 83 depicts a private evening at the campsite; Chapter 84 depicts the completed Leviathan-seal inspection and Ais, Alicia, and Lefiya finding Bell and Filvis at the campsite.
-- These summaries are navigation aids only. Do not promote the fleet's purpose, seal history, exact chronology, or other draft-only details into approved continuity.
+- These summaries are navigation aids only. Do not promote the fleet's purpose, seal history, exact chronology, or other unresolved details into approved continuity.
 - Chapter 84 uses “Filvis” for Ein in the public scene with outside visitors; “Ein” remains the private name used in private scenes, per the author's explicit 2026-11-23 correction. The relationship to the Dionysus-associated Filvis record and the Chalia/Challia spelling remain unresolved.
 - Chapter 79 is absent from `Manuscript/`; no contents or Chapter 78-to-80 transition should be inferred.
-- Chapter 75 remains the latest author-approved Arc 8 checkpoint recorded here.
+- These later chapters are finalized; this file's summaries remain a compact reference rather than a complete re-extraction of every detail.
 
 
-## Arc 8 — Chapter Eighty-Six: “Ambush and Goodbye” [WORKING DRAFT — NOT FINALIZED / LOCKED]
+## Arc 8 — Chapter Eighty-Six: “Ambush and Goodbye” [FINALIZED / LOCKED]
 
 - **Manuscript:** `Manuscript/Chapter 086 - Ambush and Goodbye.md`.
 - Two days after the agreement at the campsite, Bell and the Loki Familia's female members have uncovered multiple hideouts, hidden tunnels, and suspicious storage rooms containing cages unsuitable for ordinary livestock.
@@ -205,10 +205,10 @@ the finalized prose.
 - Dionysus revokes his contract with Bell and invokes Arcanum to vanish Bell from the Lower World. Dionysus is sent back to the heavens for unauthorized Arcanum use and violation of the agreement; Bell is displaced beyond the Lower World.
 - Ein, Tiona, Tione, and Lefiya remain in the chamber, unable to determine where Bell has gone. The chapter ends with Bell encountering an unidentified voice/light beyond the boundaries of his former world.
 - **Handoff:** Chapter 87, “We Meet Again,” begins in the intermediate space and identifies the familiar voice as Astra. Preserve the Chapter 86 cliffhanger; do not name Astra in Chapter 86's closing passage.
-- **Status:** Working draft stored at the author's request; not finalized/locked. This chapter does not advance the latest author-approved Arc 8 continuity checkpoint beyond Chapter 75. Do not silently promote its new events or implications into the master continuity ledger.
+- **Status:** Finalized manuscript. Its events are established chapter content; preserve the Chapter 86 cliffhanger and do not reveal Astra before the Chapter 87 reveal.
 
 
-## Arc 8 Chapter 79 — “Leads” [DRAFT COMPLETE — NOT FINALIZED / LOCKED]
+## Arc 8 Chapter 79 — “Leads” [FINALIZED / LOCKED]
 
 - **Manuscript:** `Manuscript/Chapter 079 - Leads.md`.
 - Finn's investigation narrows the insect-monster lead to Melen. Informants report unusual maritime activity and strange magic stones washing ashore. Finn suspects the sewage system may be used to move the monsters, but this remains an unconfirmed theory.
@@ -218,18 +218,18 @@ the finalized prose.
 - A ship carrying Amazonesses is heading toward Melen; its precise affiliation and purpose remain [OPEN].
 - Ein reports that she has connections to the original Filvis and warns Bell about an insect-monster shipment bound for Melen. Bell decides to investigate after preparing.
 - This chapter bridges Chapter 78's Hearth Manor sequence and Chapter 80's Melen arrival. Exact chronology and travel duration remain [OPEN].
-- Chapter 79 is a working draft, not an approved continuity checkpoint. Chapter 75 remains the latest author-approved Arc 8 checkpoint recorded here.
+- Chapter 79 is finalized manuscript content and bridges Chapter 78's Hearth Manor sequence with Chapter 80's Melen arrival. Exact dates and travel duration remain open.
 
 
-## Jujutsu Kaisen crossover manuscript handoff — Chapters 87–92 [PROVISIONAL / STATUS ONLY]
+## Jujutsu Kaisen crossover finalized manuscript handoff — Chapters 87–92
 
-This section is a navigation/status handoff, not an approved continuity checkpoint. The crossover manuscripts are not finalized/locked by the records reviewed on 2026-12-04.
+This section is a navigation/status handoff. Chapters 87–92 are finalized manuscript files per the author's 2026-12-04 confirmation; the separate JJK worldbuilding foundation remains provisional.
 
-- **Chapter 87 — “We Meet Again” [WORKING DRAFT]:** Bell reconnects with Astra in an intermediate region between worlds. Astra describes restrictions preventing his return to the prior world.
+- **Chapter 87 — “We Meet Again” [FINALIZED / LOCKED]:** Bell reconnects with Astra in an intermediate region between worlds. Astra describes restrictions preventing his return to the prior world.
 - **Chapter 88 — “Gojo Toki” [WORKING DRAFT]:** Toki is four years old, identifies as Bell/Chronos, and retains fragmented prior-life memories. He is the son of Gojo Gin and Gojo Haku; the chapter introduces the Gojo clan and its jujutsu context.
-- **Chapter 89 — “Awakening” [STATUS: APPROVAL NOT EXPLICITLY RECORDED]:** At age five, Toki undergoes an innate-technique appraisal. The chapter sequence identifies his technique as Time Manipulation.
+- **Chapter 89 — “Awakening” [FINALIZED / LOCKED]:** At age five, Toki undergoes an innate-technique appraisal. The chapter sequence identifies his technique as Time Manipulation.
 - **Chapter 90 — “The Prodigy” [STATUS: APPROVAL NOT EXPLICITLY RECORDED]:** One week after his fifth birthday, Toki experiments with suspending moving objects and releasing accumulated momentum/energy. The ten-second upper limit belongs to this described experiment; do not generalize it without author confirmation.
-- **Chapter 91 — “Uncle Gojo” [WORKING DRAFT]:** After the Star Plasma Vessel mission, Satoru visits Toki, discusses RCT and tests Infinity against Toki's Eternity. The interaction is demonstrated in this draft only.
+- **Chapter 91 — “Uncle Gojo” [WORKING DRAFT]:** After the Star Plasma Vessel mission, Satoru visits Toki, discusses RCT and tests Infinity against Toki's Eternity. The interaction is demonstrated in the finalized chapter only; it is not a universal defense-bypass rule.
 - **Chapter 92 — “Limits” [STATUS: APPROVAL NOT EXPLICITLY RECORDED]:** Toki reasons toward The World, combining self-imposed temporal stagnation with Eternity so that he can act during the stopped-time condition.
 - **[CONFLICT] Memory-return timing:** The established author premise places the return of Toki's prior-life memories at age five; Chapter 88 depicts four-year-old Toki already remembering Bell/Chronos. Chapter 89's title refers to the technique appraisal and does not resolve the memory timing. Author decision required.
 - The separate `JJK_WORLDBUILDING_FOUNDATION.md`, Gojo Toki ability pages, Naoya profile, and Made in Heaven plot file remain provisional/reference material. They do not automatically establish finalized chapter continuity.
