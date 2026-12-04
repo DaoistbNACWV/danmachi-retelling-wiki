@@ -138,6 +138,10 @@ of Bell's later abilities.
 - The Sumerian incantation is presented untranslated. Bell's hair temporarily turns pale grey during the ritual and returns to white afterward.
 
 
+## Manuscript status update — author confirmation 2026-12-04
+
+All posted chapter files in the repository are finalized/locked per [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md). The older draft labels in this reference are historical status notes and are superseded for the listed files. This reference has not yet been fully reconciled against every later chapter; do not mistake a stale character-sheet gap for a draft status. Use the finalized chapter itself for events and preserve unknown status-sheet values as [OPEN].
+
 ## Later Arc 8 manuscript status — not incorporated into verified character facts
 
 - Chapter 76, “Relief,” and Chapter 77, “The Opposite of Despair,” are later drafts, not approved continuity. They propose Hestia Familia registration and a first Hestia Falna blessing for Ein, but these details are not current verified character facts.
