@@ -10,17 +10,22 @@ complete prior chats.
 
 ### Source-of-truth hierarchy
 
-When sources disagree, apply this order: 1. Latest explicit user
-correction or decision. 2. Latest user-supplied chapter/draft for the
-active scene. 3. Latest confirmed master continuity save /
-character-event-timeline ledger. 4. Latest arc-specific save. 5. Earlier
-project saves and drafts. 6. DanMachi canon/reference, only where
-compatible with the retelling. 7. Assistant-generated suggestions, which
-remain proposals until accepted.
+When sources disagree, apply this order:
 
-Do not silently reconcile material conflicts. If a conflict blocks the
-requested work, ask one concise question. Otherwise preserve the latest
-supported fact and mark uncertain details `[OPEN]`.
+1. Finalized manuscript.
+2. Confirmed Story Bible.
+3. Continuity ledger / master continuity.
+4. Approved outlines and arc checkpoints.
+5. Explicit author decisions recorded in conversation, where they clarify or deliberately amend the above.
+6. Older drafts, superseded notes, and assistant-generated suggestions.
+
+A direct, explicit author-approved retcon may amend earlier finalized material; do not infer a retcon from a casual discussion or a newer draft. The repository's [Manuscript Finalization Register](Manuscript/FINALIZATION-REGISTER.md) records the author's 2026-12-04 confirmation that all posted chapter files are finalized. Its file list supersedes older draft-status labels for those exact files.
+
+Do not silently reconcile material conflicts. If a conflict blocks the requested work, ask one concise question. Otherwise preserve the latest supported fact and mark uncertain details `[OPEN]`.
+
+### Narrative imperfection rule
+
+The author deliberately permits minor mistakes, inconsistencies, imperfect recollections, and small discrepancies to make the narrative feel human rather than artificially synchronized. Preserve these by default. Do not automatically standardize names, spellings, family titles, dialogue, recollections, or minor numerical differences. Investigate material contradictions, and ask before treating an ambiguous difference as an error. Never silently correct finalized manuscript prose.
 
 ### Mandatory workflow before writing
 
