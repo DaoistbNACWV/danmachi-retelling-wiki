@@ -19,7 +19,7 @@ All individual chapter files currently posted in the repository are **[FINALIZED
 | 5 | **Spectre** | Title established; detailed source checkpoint is missing from the currently indexed material. |
 | 6 | **Point of Divergence** | Title established; Chapter 39 carries an Arc 6 label in the first source PDF. More boundary verification is required. |
 | 7 | **Rolling the Dice** | Chapters 41–61 are in the second source PDF. Chapter 46, “Arson,” is a documented checkpoint. |
-| 8 | **Crescendo** | Partial chapter files exist. Chapters 80–84 are working drafts, Chapter 79 is absent, and Chapter 75 remains the latest author-approved Arc 8 checkpoint. Historical Arc 8 folder material remains preserved. |
+| 8 | **Crescendo** | Posted Arc 8 manuscript files are finalized per the 2026-12-04 author confirmation. The current numbered manuscript endpoint is Chapter 92; Chapter 71's active and historical copies are preserved. Full Arcs 1–8 Markdown migration remains incomplete. |
 
 ## Verified chapter checkpoints
 
@@ -52,7 +52,7 @@ Repository records currently identify these chapter files/checkpoints:
 - **[Chapter 78 — “The Fool”](../Manuscript/Chapter%20078%20-%20The%20Fool.md) [DRAFT COMPLETE — AUTHOR-ACCEPTED FOR REPOSITORY; NOT FINALIZED / LOCKED]**: Bell and Ein visit Uranus's Prayer Altar about a week after Bell requested permission to use Arcanum. Bell uses spatial displacement to bring Ein to the altar and later return with her to Hearth Manor; the method remains [OPEN]. He then restores Fels's body through Chant Delay. Fels remembers the identity Senku Ishigami and his goal of developing a cure for Medusa-induced petrification. The chapter introduces the AU “Seventieth-Floor Retreat”; its wider history and the restoration spell's mechanics remain open.
 
 
-### Arc 8 — later working drafts (Chapters 80–84) [DRAFT — NOT APPROVED CHECKPOINTS]
+### Arc 8 — finalized posted chapters (Chapters 79–86)
 
 - [**Chapter 80 — “Melen”**](../Manuscript/Chapter%20080%20-%20Melen.md) [WORKING DRAFT]: Bell and Ein arrive in the port city of Melen, establish a temporary campsite, and survey the nearby beach. Ein finds no suspicious traces; Bell remains wary of the unusually peaceful sea.
 - [**Chapter 81 — “The Girls”**](../Manuscript/Chapter%20081%20-%20The%20Girls.md) [WORKING DRAFT]: Riveria supervises a Loki Familia expedition travelling to Melen to investigate the coastline and inspect a Leviathan seal. Ais, Alicia, and Lefiya are distracted by Bell's absence.
@@ -62,7 +62,7 @@ Repository records currently identify these chapter files/checkpoints:
 - **[Chapter 79 — “Leads”](../Manuscript/Chapter%20079%20-%20Leads.md) [DRAFT COMPLETE — NOT FINALIZED / LOCKED]:** Added 2026-11-29. Finn's investigation points the Loki Familia toward Melen; Loki proposes the women's expedition; Ais, Alicia, and Lefiya discuss asking Bell on a date; and Ein tells Bell about her connection to the original Filvis and a suspicious insect-monster shipment. The chapter bridges the earlier Hearth Manor sequence and Chapter 80, but exact dates and travel duration remain [OPEN].
 - Chapters 80–84 are working drafts, not finalized/locked. Their events do not create approved continuity checkpoints or alter Falna/status records. Exact chronology, the fleet's timing, the seal's wider history, and the visitors' prior knowledge of Filvis remain [OPEN].
 
-This list is intentionally not a complete chapter inventory. Check [05_MANUSCRIPT_INDEX_AND_GAPS.md](../05_MANUSCRIPT_INDEX_AND_GAPS.md) before treating any sequence as complete.
+This list is a navigation aid, not a complete chapter inventory. Check [05_MANUSCRIPT_INDEX_AND_GAPS.md](../05_MANUSCRIPT_INDEX_AND_GAPS.md) and the [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md) for exact file inventory and status.
 
 ## Chronology cautions
 
@@ -88,7 +88,7 @@ New chapters from Chapter 71 onward are stored in `Manuscript/`. Keep verified h
 
 ## Jujutsu Kaisen crossover — Chapters 87–92 [PROVISIONAL MANUSCRIPT SEQUENCE]
 
-This sequence is a navigation aid to repository manuscripts, not a finalized continuity checkpoint. Chapter approval and continuity status remain separate.
+These are finalized manuscript chapters. This navigation aid does not convert character theories, rumors, or provisional worldbuilding references into objective continuity.
 
 - **Chapter 87 — “We Meet Again” [WORKING DRAFT]:** Bell reconnects with Astra in an intermediate region between worlds. Astra explains that restrictions currently prevent Bell's return to the prior world.
 - **Chapter 88 — “Gojo Toki” [WORKING DRAFT]:** Toki is four years old and is described as remembering his prior identity as Bell/Chronos, with some memories fragmented. The chapter introduces his parents, Gojo Gin and Gojo Haku, and the Gojo clan's jujutsu background.
@@ -102,5 +102,5 @@ This sequence is a navigation aid to repository manuscripts, not a finalized con
 
 ## Source and approval cautions
 
-- The latest explicitly author-approved Arc 8 chapter remains Chapter 75 in the reviewed project references. Do not treat the JJK crossover drafts as approval of intervening DanMachi chapters.
+- The author has confirmed all posted chapter files listed in the finalization register are finalized. Use the register for manuscript status; do not rely on older approval labels in historical notes.
 - The JJK worldbuilding foundation labels itself provisional and separates JJK canon from crossover proposals. Its factual JJK-canon summaries need more precise manga/official source pointers before the wiki treats every detail as independently verified.
