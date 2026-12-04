@@ -217,7 +217,7 @@ overwrite a user-approved finalized chapter with a draft.
 - Ein tells Bell that she has connections to the original Filvis and relays a warning about a shipment of insect-type monsters heading to Melen. Bell trusts her report and decides to investigate after preparing. He has not yet arrived in Melen in this chapter.
 - Preserve the distinction between Ein and the original Filvis. Do not merge their identities.
 - This chapter bridges Chapter 78's Hearth Manor sequence and the existing Chapter 80 Melen-arrival draft. Exact dates, travel duration, and the complete chronology remain [OPEN].
-- **Status:** Draft complete and stored at the author's request; not finalized/locked. Its new events and details are not approved master continuity until the author explicitly finalizes the chapter.
+- **Status:** Finalized/locked per the author's 2026-12-04 confirmation. Its events are established chapter content; the route, responsible party, purpose, and exact chronology remain open where the chapter leaves them unresolved.
 
 
 ## Jujutsu Kaisen crossover — Chapter Ninety-One [FINALIZED / LOCKED]
