@@ -13,7 +13,7 @@ This page makes the limits of the current archive visible. It should be updated 
 **Migration completeness:** Finalization does not mean the full Arcs 1–8 manuscript has been split into individual Markdown files. Chapters 1–61 remain represented by two source PDFs, and the known migration gaps/boundaries remain open.  
 **Continuity:** The DanMachi-to-JJK crossover chapters are finalized as posted manuscript. The separate JJK worldbuilding foundation and ability-reference documents retain their own PROVISIONAL/OPEN classifications where specified. A finalized chapter does not automatically turn a character's theory, rumor, or interpretation into objective fact.
 
-## Audit — 2026-11-27
+## Historical audit snapshot — 2026-11-27 (superseded manuscript statuses)
 
 - **Repository / branch:** The requested legacy repository name resolves to `DaoistbNACWV/danmachi-retelling-wiki`; the audited branch is `main`. The pre-audit HEAD was [`71032534`](https://github.com/DaoistbNACWV/danmachi-retelling-wiki/commit/7103253410ae187bb72edaaa7d07a15158547714), 13 commits ahead of the previous audited HEAD `54fac910`.
 - **Files reviewed:** `01_PROJECT_INSTRUCTIONS.md`, `02_MASTER_CONTINUITY.md`, `03_ARC_CHECKPOINTS.md`, `04_CHARACTER_AND_WORLD_REFERENCE.md`, `05_MANUSCRIPT_INDEX_AND_GAPS.md`, `ARC_1_TO_8_MIGRATION_STATUS.md`, `MASTER_WRITING_SYSTEM_Swiss_Knife_v1.0.md`, `Wiki/Continuity-Guide.md`, relevant Wiki character/timeline/world/system pages, root and Wiki README files, and the Pages workflow. Chapters 80–84 were reviewed in full; relevant identity/relationship passages in Chapters 71, 72, 75, and 76 were cross-checked.
