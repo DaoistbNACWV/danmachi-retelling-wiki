@@ -2,6 +2,14 @@
 
 ## Manuscript Index, Completeness Audit, and Recovery Instructions
 
+
+
+## Author-confirmed manuscript finalization — 2026-12-04
+
+**All 31 individual chapter-file paths currently posted in this repository are [FINALIZED / LOCKED] by explicit author confirmation.** The authoritative file-by-file list is [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md). This decision supersedes older draft, working-draft, draft-complete, and approval-open labels below for the exact files listed in that register. Older audit entries remain as historical snapshots of what was known at the time; they are not current approval status.
+
+The two Chapter 71 copies remain preserved and both are finalized. The original Chapters 1–40 and 41–61 PDFs remain finalized source archives, not individually extracted Markdown chapters. This finalization does not fill migration gaps or create missing chapter numbers. No chapter prose was changed.
+
 ## Purpose
 
 This document prevents a continuity pack from being mistaken for the
