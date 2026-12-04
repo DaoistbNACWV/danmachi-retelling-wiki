@@ -30,7 +30,7 @@ These are preserved as source archives. They contain some chat/revision artifact
 ## Current manuscript layout
 
 - `Arc 8 - Crescendo/` — contains the existing Arc 8 chapter files for Chapters 65–69 and the preserved historical Chapter 71 copy.
-- `Manuscript/` — contains Chapter 070, the working Chapter 71 copy, Chapters 072–078, and working drafts 080–084. Chapters 072, 076–077, and 080–084 are drafts; Chapter 078 “The Fool” is an author-accepted repository draft, not finalized/locked. Chapter 079 is absent. Chapter 075 remains the latest explicitly author-approved Arc 8 chapter; Chapters 73–74 have no explicit approval marker. Keep Chapter 71 onward in `Manuscript/`; do not move or duplicate files.
+- `Manuscript/` — contains Chapter 070, the working Chapter 71 copy, Chapters 072–092 with existing numbering/filename gaps, and the historical Chapter 71 copy remains preserved in its original arc folder. Chapters 072, 076–077, 079–089, and 091 have draft/working-draft status in the available index or commit history. Chapters 090 and 092 have no explicit approval marker in their files or add commits; their approval status remains open. Chapter 075 remains the latest explicitly author-approved Arc 8 chapter in the reviewed references. Chapters 073–074 approval status remains unclear. Chapter 093 is absent from the inspected tree. Keep Chapter 71 onward in `Manuscript/`; do not move or duplicate files.
 - `Drafts/` — contains the revised Arc 1 Chapter 3 passage, explicitly marked as a draft and not finalized. It is separate from the working `Manuscript/` sequence.
 
 - Chapters 1–61 are preserved in the two source PDFs, but have not yet been split into individual chapter files.
