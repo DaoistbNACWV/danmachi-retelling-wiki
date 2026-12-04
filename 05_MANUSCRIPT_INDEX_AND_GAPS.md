@@ -93,7 +93,7 @@ overwrite a user-approved finalized chapter with a draft.
 - `Arc 8 - Crescendo/Chapter 67 - My Hero.md` — Chapter Sixty-Seven, "My Hero." Bell spars with Ais using Crimson Order, a rapier originally forged as a gift for Astrea. Bell recognizes Ais's inherited Waldstein swordsmanship, demonstrates a more refined application, and the spar escalates through Ariel and Ais's black wind. Bell ends the fight with Dispel, then speaks with Ais about strength, self-understanding, and being a hero.
 - `Arc 8 - Crescendo/Chapter 69 - The Trap.md` — Chapter Sixty-Nine, "The Trap." Added as a standalone narrative featuring Bell Cranel and Ein/Filvis Chalia. Its chapter record explicitly states that the encounter is not automatically binding continuity for later Arc 8 chapters unless the author confirms it.
 - These individual chapter files do not make the repository a complete Arc 8 or Arcs 1--8 manuscript compilation.
-- `Manuscript/Chapter 072 - Purification.md` — Chapter Seventy-Two, "Purification." Finalized chapter: Bell begins investigating Ein's purification and the ethical risks of eugenics; Filvis secretly moves against Dionysus; Dionysus faces pressure from the Council of the Dark Factions; and the Black Hand is introduced with its leader deliberately unnamed. Project: Succession is foreshadowed. Treat the chapter's new details as provisional pending author review.
+- `Manuscript/Chapter 072 - Purification.md` — Chapter Seventy-Two, "Purification." Finalized chapter: Bell begins investigating Ein's purification and the ethical risks of eugenics; Filvis secretly moves against Dionysus; Dionysus faces pressure from the Council of the Dark Factions; and the Black Hand is introduced with its leader deliberately unnamed. Project: Succession is foreshadowed. Treat the chapter's events as finalized manuscript content; leave unspecified mechanics and motives open.
 - `Manuscript/Chapter 073 - Test One.md` — Chapter Seventy-Three, "Test One." Bell begins the first controlled procedure to extract Ein's corruption, successfully removing a substantial portion while discovering that the remaining concentrations are dangerously integrated with vital structures.
 - `Manuscript/Chapter 074 - Test - Permission to Use Arcanum.md` — Chapter Seventy-Four, "Test: Permission to Use Arcanum." Bell rejects cloning Ein as a solution, weighs high-tier cleansing magic against controlled arcanum use, theorizes that Fluctuation is residual arcanum, and obtains Uranus's authorization to use arcanum for the purification procedure. The next planned stage is preparation for Test Two; success is not yet established.
 
@@ -127,7 +127,7 @@ overwrite a user-approved finalized chapter with a draft.
 - **Chapter-established status details:** Level One; three skills — Felicitas, Sancta Natura, and Lux Aeterna; three spells — Lux Thyrsos, Lux Grail, and Eunoia. The chapter does not grant Development Abilities or equipment. Elysium remains Bell's provisional theory, not a fourth skill or unlocked domain.
 - **Demonstrations in the chapter:** the three skills are tested; Lux Grail and Lux Thyrsos receive initial successful castings; Eunoia achieves only an incomplete manifestation with rapidly increasing Mind consumption and successful voluntary dismissal. Sol Invictus, Aegis of Heaven, and Symphonia are not mastered.
 - The chapter distinguishes Ein (private name; public identity “Filvis” in the preceding chapter) from the separate Filvis associated with Dionysus. Their connection and identity-record relationship remain unresolved; do not merge them.
-- **Dependency / approval caution:** Chapter 77 relies on Chapter 76's proposed Guild registration and Hestia Familia membership. Both chapters remain drafts; their new events, status details, and abilities must not be promoted to approved continuity before author approval.
+- **Dependency / approval caution:** Chapter 77 relies on Chapter 76's proposed Guild registration and Hestia Familia membership. Both chapters are finalized manuscript content. The unresolved Guild/legal explanation and two-Filvis identity/record relationship remain open where the chapters do not establish them.
 - The production note reports approximately 7,500–8,000 words. A word-token count of the current narrative body is approximately 10,014 (excluding the production note); verify the intended count during draft review.
 - **[OPEN]** Chapter/reference alignment: The Chapter 77 Falna readout describes Felicitas as magical and physical reinforcement, while the standalone provisional concept explicitly calls out increased magical output. Confirm whether the physical reinforcement is an intended extension. Keep Lux Aeterna's scope consistent with the concept's safeguard that it does not turn every spell into a healing spell.
 - **[OPEN]** Spell casting: The provisional concept calls Lux Thyrsos and Lux Grail short-chant spells, but Chapter 77's first castings do not establish chant text or activation requirements. Confirm whether the chants were omitted or the spells are intended to be chantless.
@@ -137,7 +137,7 @@ overwrite a user-approved finalized chapter with a draft.
 
 - Chapter 69 (“The Trap”) and Chapter 71 (“The Loki Familia”) spell the surname **Filvis Chalia**.
 - Chapter 76 (“Relief”) spells the Guild-record name **Filvis Challia**.
-- **[CONFLICT]** Author decision required: Confirm whether the extra “l” is a typo or an intentional distinction. Preserve the source spellings until the author decides; do not silently normalize the name.
+- **Intentional variation preserved:** The source chapters use both “Chalia” and “Challia.” Per the author's narrative-imperfection rule, preserve each spelling in its own chapter and do not silently normalize it or treat the difference as a continuity defect.
 
 
 ## Arc 8 — Chapter Seventy-Eight status [FINALIZED / LOCKED]
@@ -148,7 +148,7 @@ overwrite a user-approved finalized chapter with a draft.
 - Senku remembers his scientific identity and his goal of developing a cure for Medusa-induced petrification. The chapter associates Osiris's punishment with the loss of Fels's flesh and suppressed knowledge.
 - The chapter establishes Fels's descent to the seventieth floor and introduces the AU historical event called the “Seventieth-Floor Retreat.”
 - **Open details:** the restoration spell's formal name, mechanics, costs, and limits; the complete cause, participants, date, and consequences of the Seventieth-Floor Retreat; the exact scope of Senku's recovered memories; Senku's current Falna/Level/Familia (if any); and the eventual outcome of his research.
-- **Status caution:** The chapter is author-accepted for repository storage but is not marked finalized/locked. Its new material is recorded as chapter-specific retelling continuity pending explicit finalization. Do not present the named historical event as DanMachi canon.
+- **Status:** Finalized/locked per the 2026-12-04 author confirmation. Its events are established retelling manuscript content; the named historical event remains AU material, not DanMachi canon.
 
 
 ## Arc 4 — Chapter Seventeen status [FINALIZED / LOCKED]
@@ -183,7 +183,7 @@ overwrite a user-approved finalized chapter with a draft.
 - `Manuscript/Chapter 083 - Night Life.md` — Chapter Eighty-Three, “Night Life.” **[FINALIZED / LOCKED]** Bell and Ein share a quiet, affectionate evening at their campsite after the purification. This repository version keeps the scene non-explicit and age-appropriate; it does not establish additional sexual details.
 - `Manuscript/Chapter 084 - The Break.md` — Chapter Eighty-Four, “The Break.” **[FINALIZED / LOCKED]** The Loki Familia completes its inspection of the Leviathan seal and finds it intact. Ais, Alicia, and Lefiya take a walk, notice Bell and Filvis's secluded campsite, and accidentally discover the pair cuddling. Because this encounter is in public and outsiders are present, narration and dialogue use Filvis; Ein remains her private name, used by Bell in private. Bell remains entirely unfazed, while Filvis and the three visitors react differently to the interruption. The scene establishes no sexual activity; the intimacy is affectionate cuddling.
 - These chapters are finalized/locked per the author's 2026-12-04 confirmation. Do not silently promote their new details to master continuity.
-- **[OPEN] Chapter 79 remains absent** from the current `Manuscript/` sequence. Do not infer its contents or fill the gap.
+- Chapter 79, “Leads,” is present and finalized; the earlier missing-file note is superseded.
 
 
 ## Jujutsu Kaisen crossover — Chapter Eighty-Eight [FINALIZED / LOCKED]
@@ -193,7 +193,7 @@ overwrite a user-approved finalized chapter with a draft.
 - While reading in the Gojo clan library, Toki learns the basics of cursed energy, cursed spirits, jujutsu sorcerers, innate cursed techniques, the Limitless, and the Six Eyes. The chapter identifies sixteen-year-old Gojo Satoru as Toki's uncle and the current strongest member of the clan.
 - Toki is already capable of manipulating cursed energy and using Reverse Cursed Technique at age four. The clan regards him as a prodigy, and his family's standing is elevated from a branch household to the main clan.
 - **Continuity boundary:** Toki's innate cursed technique has not yet formally manifested. The chapter places the expected manifestation around age five and leaves its identity unresolved. His former identity and Chronos nature are known to Toki but have not been disclosed to the Gojo clan.
-- **Status caution:** This is a Jujutsu Kaisen crossover working draft, not a finalized/locked chapter or an update to the main DanMachi continuity ledger. Do not infer the nature of Toki's innate technique, the extent of his retained powers, or the clan's knowledge beyond what the chapter establishes.
+- **Status:** Finalized/locked per the 2026-12-04 author confirmation. Do not infer the nature of Toki's innate technique, the extent of his retained powers, or the clan's knowledge beyond what the chapter establishes.
 
 
 ## Arc 8 — Chapters Eighty-Five through Eighty-Seven [FINALIZED / LOCKED]
@@ -203,7 +203,7 @@ overwrite a user-approved finalized chapter with a draft.
 - `Manuscript/Chapter 087 - We Meet Again.md` — Chapter Eighty-Seven, “We Meet Again.” **[FINALIZED / LOCKED]** Continues Bell's displacement: he drifts in an intermediate region between established worlds and reconnects with Astra, who explains that the world is rejecting his return under restrictions that cannot presently be overcome. The chapter's further developments remain governed by its manuscript text.
 - Chapter 86's unidentified voice at the ending is intentionally left unnamed in that chapter; Chapter 87 identifies the familiar voice as Astra. Do not disclose that identity earlier than the Chapter 87 reveal when preserving Chapter 86's suspense.
 - These chapters are finalized/locked per the author's 2026-12-04 confirmation. Their narrative events are established chapter content; preserve unresolved theories, reports, and mechanics as unresolved.
-- Chapter 79 remains absent from `Manuscript/`; do not infer its contents or fill the gap.
+- Chapter 79, “Leads,” is present in `Manuscript/` and finalized; the earlier missing-file note is superseded.
 
 
 ## Arc 8 — Chapter Seventy-Nine: “Leads” [FINALIZED / LOCKED]
@@ -232,7 +232,7 @@ overwrite a user-approved finalized chapter with a draft.
 ## Jujutsu Kaisen crossover — Chapters Eighty-Nine and Ninety [FINALIZED / LOCKED]
 
 - `Manuscript/Chapter 089 - Awakening.md` — Chapter Eighty-Nine, “Awakening.” The five-year-old Toki undergoes a Gojo-clan appraisal. The chapter establishes the manifestation and examination of his innate cursed technique, identified in the surrounding sequence as Time Manipulation. The ceremony and technique discovery are manuscript events; no explicit finalized/author-approved marker was found in the chapter or its add/index commits.
-- `Manuscript/Chapter-90-The-Prodigy.md` — Chapter Ninety, “The Prodigy.” One week after Toki's fifth birthday, he tests an application that suspends moving objects and releases them with accumulated momentum/energy. The chapter describes a ten-second upper limit for this experiment and demonstrates a projectile test. Treat these as chapter-specific working mechanics, not finalized universal limits, until approval is recorded.
+- `Manuscript/Chapter-90-The-Prodigy.md` — Chapter Ninety, “The Prodigy.” One week after Toki's fifth birthday, he tests an application that suspends moving objects and releases them with accumulated momentum/energy. The finalized chapter describes a ten-second upper limit for this experiment and demonstrates a projectile test. Treat these as chapter-specific working mechanics, not finalized universal limits, until approval is recorded.
 - **[CONFLICT] Memory-return age:** Chapter 88 describes four-year-old Toki as already remembering Bell/Chronos, while the established author premise places the return of those memories at the awakening age of five. Chapter 89's “Awakening” is the innate-technique appraisal; it does not explicitly resolve the memory-return timing. Preserve both source records and request author resolution; do not rewrite either chapter or assume the title resolves the conflict.
 
 ## Jujutsu Kaisen crossover — Chapter Ninety-Two [FINALIZED / LOCKED]
