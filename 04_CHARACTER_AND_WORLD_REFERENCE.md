@@ -165,7 +165,7 @@ All posted chapter files in the repository are finalized/locked per [Manuscript/
 ## Arc 4 — Bell's first Hestia Falna [CHAPTER 17 — FINALIZED / LOCKED]
 
 - Chapter Seventeen, “Hearth,” depicts Bell joining the Hestia Familia and receiving his first Falna from Hestia in the abandoned church.
-- The draft lists Bell as fourteen, Race “Human?”, Level One, with S/999 in STR, END, DEX, AGI, and MAG; skills Alchemy, Synthetase, Mana Control, Divination, and The Flow; and seven named spells.
+- The finalized Chapter 17 lists Bell as fourteen, Race “Human?”, Level One, with S/999 in STR, END, DEX, AGI, and MAG; skills Alchemy, Synthetase, Mana Control, Divination, and The Flow; and seven named spells.
 - It also lists a large number of Development Abilities at Level One. This is a proposed retelling exception to the usual Level 2+ framework and is not yet finalized/locked.
 - **Status:** Finalized chapter. Use these values as established for the Chapter 17 scene; do not assume they remain Bell's current status in later chapters without checking subsequent updates.
 
