@@ -1,6 +1,6 @@
 # Arc 1–8 Migration Status
 
-Last audited: 2026-11-20
+Last audited: 2026-12-04
 Repository: https://github.com/DaoistbNACWV/danmachi-retelling-wiki
 Branch: main
 
@@ -62,3 +62,8 @@ The corresponding cross-reference has been copied into `06_MANUSCRIPT_CROSS_REFE
 - Chapters 1–61 have not yet been split into individual Markdown files here.
 - Arc 1/2, Arc 4/5, and some Arc 6/7 boundaries still need source verification.
 - No missing chapter has been recreated from summaries or continuity notes.
+
+
+## Audit note — 2026-12-04
+
+The Arc 1–8 migration ledger remains focused on DanMachi manuscript recovery and should not be treated as a full inventory of the later Jujutsu Kaisen crossover. The current `Manuscript/` tree now contains Chapter 079 and Chapters 085–092, in addition to the previously recorded Arc 8 files. The crossover manuscripts and their new reference files are provisional or have approval status not explicitly recorded; they do not change the approved Arc 8 checkpoint. Chapter 075 remains the latest explicitly author-approved Arc 8 chapter in the reviewed references. See `05_MANUSCRIPT_INDEX_AND_GAPS.md` and `Wiki/Editorial-Status.md` for the detailed crossover sequence, status distinctions, and open memory-return conflict. No source PDF or historical chapter was moved or modified during this audit.
