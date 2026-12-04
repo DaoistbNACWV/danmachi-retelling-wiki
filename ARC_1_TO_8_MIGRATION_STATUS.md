@@ -19,6 +19,10 @@ The corresponding cross-reference has been copied into `06_MANUSCRIPT_CROSS_REFE
 
 **Status update (2026-11-09):** Both original PDFs have now been committed to the repository root: `Chapter One- That Changes Everything (1).pdf` and `Forty one .pdf`. Their extracted text includes chat/revision artifacts, assistant status messages, and promotional footers. Preserve the original PDFs unchanged as source archives; clean narrative chapter files should be produced only after chapter-by-chapter validation. Do not silently delete or rewrite author-approved prose during cleanup.
 
+## Author-confirmed chapter finalization — 2026-12-04
+
+The author confirms that all posted chapter files listed in [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md) are **[FINALIZED / LOCKED]**. This supersedes older draft-status labels for those exact files, including the Arc 8 and JJK crossover manuscripts. The two original PDFs remain finalized source archives. Finalization does not mean all chapters have been migrated into individual Markdown files; preserve the documented gaps and source-boundary questions. No manuscript prose was changed.
+
 ## Arc-by-arc status
 
 | Arc | Project title | Current evidence | Migration status |
@@ -30,7 +34,7 @@ The corresponding cross-reference has been copied into `06_MANUSCRIPT_CROSS_REFE
 | 5 | Spectre | Arc 5 title is confirmed in a later handoff, but its detailed save was not found in the current source set. | Continuity gap; do not reconstruct from guesswork. |
 | 6 | Point of Divergence | Chapter 39 is explicitly marked with the Arc 6 label in the first PDF; Chapter 40 follows as “The Camp.” | Partial boundary evidence; verify transition and full arc contents. |
 | 7 | Rolling the Dice | Chapters 41–61 are in the second PDF; Chapter 46 “Arson” is the documented Arc 7 checkpoint. | Manuscript source found; chapter files not yet migrated. |
-| 8 | Crescendo | `Arc 8 - Crescendo/` contains Chapters 65–69 and the preserved historical Chapter 71 copy; `Manuscript/` contains Chapter 070, the working Chapter 71 copy, Chapters 072–078, and working drafts 080–084. Chapter 079 is absent. Chapters 72, 76–77, and 80–84 are drafts; Chapter 78 is author-accepted for repository storage but not finalized/locked; Chapter 73–74 approval status remains unrecorded. | Partially present; preserve the Chapter 71 historical copy and working path, track the Chapter 79 gap, and verify draft approvals before promotion. |
+| 8 | Crescendo | Arc 8 chapter files currently posted in the repository are finalized per the 2026-12-04 author confirmation. See the finalization register for exact paths. Chapter 71's historical and active copies are both preserved. | Partially present as individual files; finalization is confirmed, but full chapter-by-chapter migration remains incomplete. |
 
 ## Known editorial issues to preserve during migration
 
