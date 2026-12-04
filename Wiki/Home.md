@@ -4,7 +4,7 @@ Welcome to the GitHub Wiki for **DanMachi: Retelling of the Legend**.
 
 This GitHub Wiki landing page mirrors the structured reference pages in the main repository's `Wiki/` directory and the public website.
 
-**Current manuscript status (2026-11-27):** Chapter 84 is the highest-numbered working file; Chapters 80–84 are drafts, Chapter 79 is absent, and Chapter 75 remains the latest author-approved Arc 8 checkpoint. See [Editorial Status](https://github.com/DaoistbNACWV/danmachi-retelling-wiki/blob/main/Wiki/Editorial-Status.md).
+**Current manuscript status (2026-12-04):** Chapter 92 is the latest numbered file in the inspected `Manuscript/` tree. Chapter 79 and Chapters 85–92 are present; the JJK crossover sequence is provisional, and Chapters 90 and 92 have no explicit approval marker. Chapter 75 remains the latest explicitly author-approved Arc 8 chapter in the reviewed project references. Chapter 93 is absent. See [Editorial Status](https://github.com/DaoistbNACWV/danmachi-retelling-wiki/blob/main/Wiki/Editorial-Status.md) and [Timeline](https://github.com/DaoistbNACWV/danmachi-retelling-wiki/blob/main/Wiki/Timeline-and-Arcs.md). See [Editorial Status](https://github.com/DaoistbNACWV/danmachi-retelling-wiki/blob/main/Wiki/Editorial-Status.md).
 
 ## Explore
 
