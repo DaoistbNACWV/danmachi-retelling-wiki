@@ -53,6 +53,10 @@ compilation.
                                                   automatically.
   -----------------------------------------------------------------------
 
+## Manuscript approval status — author confirmation 2026-12-04
+
+Every individual chapter file listed in [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md) is **[FINALIZED / LOCKED]**. This author confirmation supersedes earlier draft/working-draft labels for those files. The checkpoint summaries below remain summaries, not substitutes for finalized chapter prose. Claims made by characters remain subject to the evidence and knowledge boundaries established in the manuscript. Preserve deliberate minor inconsistencies; do not silently correct them.
+
 ## Arc 3 chapter checkpoint
 
 ### Chapter 13 --- Lefiya
