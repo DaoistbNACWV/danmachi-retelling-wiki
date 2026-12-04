@@ -182,7 +182,7 @@ the finalized prose.
 - **Manuscript:** `Arc 4 - New Home/Chapter 17 - Hearth.md`.
 - Bell joins the Hestia Familia as its first member. Hestia brings him to the abandoned church; its basement can accommodate three people. Bell reminisces about his former hideout, then cleans and repairs the living space with Hestia.
 - Hestia performs Bell's first Falna blessing. She perceives his soul as deeply unusual and unsettling.
-- The draft lists Bell as fourteen, Race “Human?”, Level One, with S/999 in STR, END, DEX, AGI, and MAG; five skills; seven spells; and numerous Development Abilities.
+- The finalized chapter lists Bell as fourteen, Race “Human?”, Level One, with S/999 in STR, END, DEX, AGI, and MAG; five skills; seven spells; and numerous Development Abilities.
 - **Status:** Finalized manuscript. The detailed Falna values, skills, spells, Development Abilities, and their mechanics are established as depicted in this chapter. The broad Level One Development Ability list is an apparent exception to the usual canon framework and requires author confirmation. Do not treat this entry as an approved status ledger until confirmed.
 
 
