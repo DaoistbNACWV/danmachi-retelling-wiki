@@ -9,6 +9,10 @@ user-provided context.\
 not claim to reproduce every chapter or every prior chat. Any
 unsupported field remains `[OPEN]`.
 
+## Manuscript status authority — 2026-12-04
+
+The author has confirmed that all posted chapter files listed in [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md) are **[FINALIZED / LOCKED]**. Older draft-status labels in earlier index/checkpoint snapshots are superseded for those exact files. This does not promote a character's theory, rumor, or mistaken belief into objective fact. Preserve intentional minor inconsistencies and do not silently edit finalized prose.
+
 ## Project premise and protagonist direction
 
 -   The story is a DanMachi retelling with a deliberately altered
