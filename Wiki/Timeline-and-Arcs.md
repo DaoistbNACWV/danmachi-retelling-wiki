@@ -4,6 +4,10 @@
 
 This is a navigation index, not a reconstructed full chronology. Arc titles are established project labels. Chapter ranges and events are included only where repository sources support them.
 
+## Manuscript approval status — author confirmation 2026-12-04
+
+All individual chapter files currently posted in the repository are **[FINALIZED / LOCKED]**. The exact inventory is in [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md). Any older `[DRAFT]`, `[WORKING DRAFT]`, or approval-open label in this navigation page is superseded for files in that register; dated historical audit notes remain historical. This changes manuscript approval status only, not the evidence classification of claims inside a chapter. Intentional minor inconsistencies remain preserved.
+
 ## Arc directory
 
 | Arc | Title | Evidence currently recorded |
