@@ -259,3 +259,12 @@ overwrite a user-approved finalized chapter with a draft.
 - **Geographic boundary:** The chapter does not name a specific African country. Do not assign the events to a real country or treat the fictional region as representative of Africa as a whole.
 - **Status:** Chapter 93 remains governed by its existing manuscript status. Chapter 94 is newly added and remains **[DRAFT — AUTHOR REVIEW PENDING]**; it is not covered by the 2026-12-04 finalization confirmation or the existing finalization register.
 - **Supersedes stale endpoint notes above:** Chapter 93 is present in the repository, and Chapter 94 is now the latest numbered manuscript file. Earlier statements that Chapter 93 was absent and Chapter 92 was the latest endpoint are historical audit snapshots, not current repository state.
+
+
+## Jujutsu Kaisen crossover — Chapter Ninety-Five [CURRENT]
+
+- `Manuscript/Chapter 095 - The Assignment.md` — Chapter Ninety-Five, “The Assignment.” Following Chapter 94, seventeen-year-old Gojo Toki gradually reconnects with the jujutsu world after returning from six years in Africa. Gojo Satoru asks him to provide additional, precautionary security for the upcoming Kyoto Goodwill Event. Toki accepts, with the explicit understanding that he is not a competitor and is not expected to fight or intervene unless something goes wrong.
+- The central relationship scene is a familiar, humorous conversation between Toki and Satoru. The chapter introduces the event's interschool significance, the competitive atmosphere between Tokyo and Kyoto, preparations, and the participating Tokyo students, including Yuji Itadori, who is already out of hiding.
+- **Continuity restrictions:** No confirmed threat or foreknowledge of Hanami's attack is established. The attack does not begin in this chapter. Toki does not awaken Ephemeral, land a Black Flash, confront Hanami, or participate in the competition.
+- **Status:** Newly added manuscript; **[DRAFT — AUTHOR REVIEW PENDING]**. It is not covered by the 2026-12-04 finalization confirmation and has not been marked finalized.
+- **Current crossover endpoint:** Chapter 95 is now the latest numbered Jujutsu Kaisen crossover manuscript in the repository. Chapter 96 is reserved for the ensemble Goodwill Event and attack; Chapter 97 is reserved for Toki's confrontation with Hanami, his first Black Flash, and Ephemeral's awakening.
