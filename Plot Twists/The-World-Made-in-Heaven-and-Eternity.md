@@ -255,7 +255,15 @@ The intended satisfaction is that Naoya's ambition and technique matter to the s
 
 ---
 
-## 10. Status and Open Development
+## 10. Recursive Eternity — Related Technique Interaction
+
+Chapter 98 introduces **Recursive Eternity**, an interaction between Toki's existing Eternity and Ephemeral abilities. It is classified as an application/interaction, not a separate innate cursed technique. The original one-minute ceiling remains intact: Ephemeral imposes an ending, Eternity rejects it and returns to the preceding minute, and the process perpetuates without manual restarts. Only the initial activations incur their ordinary expenditure; recursive repetitions generate no additional expenditure.
+
+The full provisional mechanics reference, including the binding-vow condition, automatic/manual functions, expenditure rules, and continuity safeguards, is documented separately in [Recursive Eternity — Interaction Between Eternity and Ephemeral](Recursive-Eternity.md). Do not duplicate or independently revise those mechanics here.
+
+---
+
+## 11. Status and Open Development
 
 **Established in discussion**
 - Naoya's revised personality, motivation, power standing, cursed-energy ranking, and Black Flash records.
