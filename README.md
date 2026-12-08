@@ -19,6 +19,7 @@ The [Project Wiki](Wiki/README.md) is the navigable encyclopedia for characters,
 - `BATCH-CHAPTER-WRITER-1.md` — optional multi-chapter workflow; 900–1,200 words per chapter, consecutive numbering, and natural narrative split points.
 - `JJK_WORLDBUILDING_FOUNDATION.md` — provisional Jujutsu Kaisen crossover reference; separates JJK canon, proposed crossover rules, and unresolved mechanics.
 - `Plot Twists/The-World-Made-in-Heaven-and-Eternity.md` — provisional Toki/Naoya temporal-development and Made in Heaven concept file.
+- `Plot Twists/Recursive-Eternity.md` — provisional Chapter 98 reference for the interaction between Eternity and Ephemeral.
 
 ## Source manuscripts committed
 
