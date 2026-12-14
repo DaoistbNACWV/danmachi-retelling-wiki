@@ -49,3 +49,9 @@ Keep current chapters from Chapter 71 onward in `Manuscript/`. Keep verified his
 - **Repository wiki sources:** [Wiki/](Wiki/README.md). These Markdown pages are the source of truth for the public site's article content.
 - **GitHub Wiki landing-page draft:** [Wiki/Home.md](Wiki/Home.md). The native GitHub Wiki is a separate feature and must be initialized once from the repository's Wiki tab before its pages can be mirrored there.
 - **Website implementation and deployment instructions:** [docs/README.md](docs/README.md).
+
+
+### Jujutsu Kaisen crossover manuscript
+
+- The latest committed JJK crossover chapter is `Manuscript/Chapter 106 - Butterfly Effect.md` (draft; author review pending).
+- Chapter 105 is stored at `Manuscript/Chapter 105 - Sukuna.md`. Chapters 98–104 remain unverified as individual committed manuscript files; consult `05_MANUSCRIPT_INDEX_AND_GAPS.md` for the current sequence and continuity caveats.
