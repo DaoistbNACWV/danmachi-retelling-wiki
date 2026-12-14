@@ -268,3 +268,14 @@ overwrite a user-approved finalized chapter with a draft.
 - **Continuity restrictions:** No confirmed threat or foreknowledge of Hanami's attack is established. The attack does not begin in this chapter. Toki does not awaken Ephemeral, land a Black Flash, confront Hanami, or participate in the competition.
 - **Status:** Newly added manuscript; **[DRAFT — AUTHOR REVIEW PENDING]**. It is not covered by the 2026-12-04 finalization confirmation and has not been marked finalized.
 - **Current crossover endpoint:** Chapter 95 is now the latest numbered Jujutsu Kaisen crossover manuscript in the repository. Chapter 96 is reserved for the ensemble Goodwill Event and attack; Chapter 97 is reserved for Toki's confrontation with Hanami, his first Black Flash, and Ephemeral's awakening.
+
+
+## Jujutsu Kaisen crossover — Chapter One Hundred and Five [CURRENT]
+
+- `Manuscript/Chapter 105 - Sukuna.md` — Chapter One Hundred and Five, “Sukuna.” Newly added manuscript; **[DRAFT — AUTHOR REVIEW PENDING]**.
+- Sukuna is in Megumi Fushiguro's body, has all twenty fingers, and possesses the Ten Shadows Technique and Prison Realm. He releases Gojo Satoru and challenges him immediately.
+- Their domains clash. Sukuna's preparation gives him an advantage over Gojo, who has only just been released. The fight moves through a forest, where Sukuna summons Mahoraga and uses its adaptation to develop a spatial slash capable of cutting the space occupied by Gojo rather than approaching through Infinity.
+- Gojo unleashes an amplified Hollow Purple with the original chant, clearing the forest, but believes the attack has ended the fight only briefly. Sukuna survives and kills Gojo with the adapted spatial slash.
+- **Current crossover endpoint:** Chapter 105. Gojo Satoru is dead; Sukuna remains alive and leaves the battlefield. Toki's awareness and response are still open.
+- **Sequence caveat:** Chapters 98–104 have been discussed in the ongoing writing workflow, but their individual manuscript files and exact repository paths were not verified during this update. This entry does not claim that those files have been committed or independently audited.
+- **Status:** Draft pending author review. Do not add Chapter 105 to the finalized register until the author explicitly finalizes it.
