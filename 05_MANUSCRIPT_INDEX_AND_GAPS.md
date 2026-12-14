@@ -279,3 +279,16 @@ overwrite a user-approved finalized chapter with a draft.
 - **Current crossover endpoint:** Chapter 105. Gojo Satoru is dead; Sukuna remains alive and leaves the battlefield. Toki's awareness and response are still open.
 - **Sequence caveat:** Chapters 98–104 have been discussed in the ongoing writing workflow, but their individual manuscript files and exact repository paths were not verified during this update. This entry does not claim that those files have been committed or independently audited.
 - **Status:** Draft pending author review. Do not add Chapter 105 to the finalized register until the author explicitly finalizes it.
+
+
+## Jujutsu Kaisen crossover — Chapter One Hundred and Six [CURRENT]
+
+- `Manuscript/Chapter 106 - Butterfly Effect.md` — Chapter One Hundred and Six, “Butterfly Effect.” Added after Chapter 105; **[DRAFT — AUTHOR REVIEW PENDING]**.
+- Toki examines a book left among Kenjaku's materials and identifies the Merger as Kenjaku's larger objective involving Tengen and humanity. The information connects with Toki's earlier suspicions from his years in Africa, although he does not conclude that every incident he encountered there was necessarily part of Kenjaku's plan.
+- Toki recalls Sukuna's brief remarks at the end of Chapter 105 about the Culling Game, its remaining players, and unrevealed sorcerers. The Culling Game is recognized as part of the larger mechanism; the chapter does not give Sukuna additional dialogue or knowledge beyond the Chapter 105 manuscript.
+- Toki and Naoya discuss Naoya's Domain Expansion, **Time Relapse Portal**, which attacks a target's past, present, and future simultaneously and can erase the target from history. Naoya states that he has vowed to use it only if absolutely necessary.
+- Naoya explains **Instantaneous Movement** as a preprogrammed attack whose effect can occur before its corresponding action. Its use consumes stamina and lifespan. He also explains that he can accelerate or slow his perception. Naoya claims to possess the largest cursed-energy reserve ever recorded; preserve this as the character's stated claim unless separately established by the manuscript.
+- In a separate scene, Sukuna repairs Gojo Satoru's corpse, orders Uraume to prepare the bath, and submerges himself and the corpse in it. A transformed figure emerges with four arms, two mouths, six eyes, white hair, and a height of seven feet six inches.
+- **Continuity boundary:** Chapter 105 ends with Sukuna inhabiting Megumi Fushiguro's body and Gojo Satoru dead on the battlefield. Chapter 106 introduces the bath and the transformed figure, but does not fully explain the metaphysical mechanics or precise relationship between Sukuna, the corpse, and the resulting body. Do not invent a definitive explanation until the author establishes it.
+- **Current crossover endpoint:** Chapter 106. Toki and Naoya have identified the Merger as an urgent threat; Sukuna's post-bath form has appeared. The chapter remains a draft and is not finalized/locked.
+- **Sequence caveat:** Chapters 98–104 remain unverified as individual committed manuscript files in the repository snapshot reviewed for this update. Do not infer their contents or silently fill their manuscript gaps.
