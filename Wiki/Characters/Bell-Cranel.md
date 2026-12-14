@@ -16,6 +16,61 @@ Bell Cranel is the central protagonist of *DanMachi: Retelling of the Legend*. T
 - **Development:** Bell's mental growth through dream-time is part of the early premise. [NEW]
 - **Prototype wand:** An early wand made from Forest of Wishe wood is recorded with estimated performance changes of +12% output, -5% mental consumption, and +40% effective range. These are project-specific estimates, not DanMachi canon. [NEW]
 
+## Cross-world life, subjective age, and return to Gekai
+
+### Two lifetimes
+
+The return-era Bell carries the memories and lived experience of both his original life as Bell Cranel and his subsequent existence as Gojo Toki in the Jujutsu Kaisen world.
+
+| Period | Recorded age / experience |
+|---|---:|
+| Bell Cranel age at transition into the Jujutsu Kaisen world | 14 years |
+| Additional life as Gojo Toki, through the events culminating in Chapter 108 | 17+ years |
+| **Combined subjective lived experience** | **31+ years** |
+| Gojo Toki's physical age at the return point | **18–19 years** |
+
+**[LOCKED — AUTHOR-ESTABLISHED]** The working age calculation for Bell's return uses Bell at age 14 at the transition, plus 17+ years of lived experience as Gojo Toki: 14 + 17+ = **31+ years of subjective lived experience**. This is the accumulated experience of both lives, not a claim that 31+ years have elapsed in Gekai.
+
+**[LOCKED — AUTHOR-ESTABLISHED]** At the point of return to Gekai, the body Bell inhabits is Gojo Toki's reincarnated body, physically **18–19 years old** according to the author's calculation. This is an age range, not an exact single-year determination; do not arbitrarily choose 18 or 19 unless the author later fixes the precise age.
+
+### Three distinct age measures
+
+Do not collapse these categories into one age:
+
+- **Subjective age / lived experience:** 31+ years, based on the two-life calculation above.
+- **Physical age:** 18–19 years at the return point, referring to Gojo Toki's body.
+- **Gekai chronological age / elapsed time:** [OPEN] The amount of time that has passed in Gekai during Bell's absence has not been established here.
+
+Bell's original physical body was destroyed by the Living Tribunal. He does **not** return in that original body. The body present at the return point is the body he lived in as Gojo Toki after reincarnation in the Jujutsu Kaisen world. The exact mechanics of the transition back to Gekai and any time differential remain open; neither changes the author-established 18–19 physical-age range or 31+ subjective-experience calculation.
+
+### Return-era characterization
+
+Bell remains Bell Cranel. His life as Gojo Toki is an additional lived existence, not a replacement identity that erases his original self.
+
+The return should preserve the contrast between:
+- the familiar Bell whom Ein and the others remember;
+- the person who returns carrying 31+ years of subjective experience;
+- the memories of a second life shaped by the Jujutsu Kaisen world, its conflicts, relationships, and the catastrophic conclusion in Chapter 108.
+
+His additional experience may influence his judgment, emotional responses, patience, threat assessment, and manner of speaking. Show those changes through behavior and interaction rather than reducing him to a permanently detached or emotionless adult. He retains his established personality, attachments, flaws, and capacity for genuine emotion.
+
+### Relationships and age comparisons
+
+- **Ein:** Bell's return does not erase their established relationship. The Chapter 75 checkpoint explicitly identifies Ein as Bell's girlfriend.
+- Bell has 31+ years of subjective lived experience. Whether this makes him older than Ein in a chronological or subjective comparison cannot be conclusively stated until Ein's corresponding age / lived-experience basis is established.
+- Do not use Bell's subjective age alone to assign Ein an age, change their relationship, or infer how either character understands the age difference.
+- Other characters in Gekai should not automatically know about Bell's second life or accumulated experience. Their knowledge must follow what Bell reveals and what they personally witness.
+
+### Continuity safeguards
+
+1. Use **31+ years** when referring to Bell's combined subjective lived experience after the Chapter 108 culmination and return.
+2. Use **18–19 years** for the physical age of Gojo Toki's body at the return point. Preserve the range; do not arbitrarily select one exact age.
+3. Do not replace Bell's established original age of 14 in earlier DanMachi scenes or historical status snapshots.
+4. Do not assign the original Bell body to the return-era character; that body was destroyed by the Living Tribunal.
+5. Do not assume 17+ years passed in Gekai; the 17+ figure describes the additional Toki life in the user's age calculation.
+6. Preserve Bell Cranel and Gojo Toki as two lives/identities belonging to the same continuing individual, with Gojo Toki's body as the return body.
+7. The exact transition mechanics, Gekai time differential, and Ein's corresponding age remain [OPEN] until established by the author.
+
 ## Characterization principles
 
 The author-established direction is that Bell should be capable without being invincible, intelligent without being omniscient, and strong without automatically becoming the strongest. He may think analytically and calculate risks, opponents, and compatibility, but he must retain believable emotion, flaws, and limitations.
@@ -61,6 +116,8 @@ Do not import an old status sheet as current without checking its chapter date a
 - Chapter 84 uses “Filvis” for Ein in the public scene with outside visitors, following the author's explicit 2026-11-23 naming correction. This does not resolve the separate Dionysus-associated Filvis record.
 
 ## Sources
+
+- Jujutsu Kaisen crossover continuity through Chapter 108 — Gojo Toki's additional 17+ years of lived experience; the Living Tribunal destroyed Bell's original body before his reincarnation as Gojo Toki; the author establishes Gojo Toki's return-body age as 18–19 and combined subjective experience as 31+ years.
 
 - [01_PROJECT_INSTRUCTIONS.md](../../01_PROJECT_INSTRUCTIONS.md) — characterization and status rules.
 - [02_MASTER_CONTINUITY.md](../../02_MASTER_CONTINUITY.md) — supported premise and arc checkpoints.
