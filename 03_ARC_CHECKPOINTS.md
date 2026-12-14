@@ -234,3 +234,16 @@ This section is a navigation/status handoff. Chapters 87–92 are finalized manu
 - **[CONFLICT] Memory-return timing:** The established author premise places the return of Toki's prior-life memories at age five; Chapter 88 depicts four-year-old Toki already remembering Bell/Chronos. Chapter 89's title refers to the technique appraisal and does not resolve the memory timing. Author decision required.
 - The separate `JJK_WORLDBUILDING_FOUNDATION.md`, Gojo Toki ability pages, Naoya profile, and Made in Heaven plot file remain provisional/reference material. They do not automatically establish finalized chapter continuity.
 - Chapter 93 is not present in the inspected `Manuscript/` tree. Preserve existing filenames, including `Chapter-90-The-Prodigy.md`; do not renumber or move files.
+
+
+## Jujutsu Kaisen crossover — Chapter One Hundred and Five: “Sukuna” [DRAFT — AUTHOR REVIEW PENDING]
+
+- **Manuscript:** `Manuscript/Chapter 105 - Sukuna.md`.
+- Sukuna has taken Megumi Fushiguro as his vessel, obtained the remaining five fingers delivered by Jogo, and now possesses all twenty fingers. He has access to Megumi's Ten Shadows Technique and the Prison Realm.
+- Sukuna opens the Prison Realm and releases Gojo Satoru. The two immediately engage in a Domain Expansion clash: Unlimited Void against Malevolent Shrine. Sukuna has prepared for the confrontation, while Gojo is forced to respond immediately after release.
+- The battle continues in a forest. Sukuna summons Mahoraga, whose adaptation develops an answer to Gojo's Infinity. The chapter depicts repeated domain clashes, close combat, and Mahoraga's wheel turning as the adaptation progresses.
+- Gojo attempts to finish the fight with an amplified Hollow Purple, using the chant: “Nine Ropes. Polarized Light. Crow and Shomyo. The gap between within and without.”
+- Gojo initially believes the attack has ended the confrontation. Sukuna survives and uses the model supplied by Mahoraga's adaptation to target the space occupied by Gojo, killing him despite Infinity.
+- **Ending state:** Gojo Satoru is dead. Sukuna survives and leaves the devastated forest. Toki is not present; Gojo's final thought turns toward him, but Toki's knowledge, reaction, and next actions are not established here.
+- **Continuity boundary:** This checkpoint records the chapter's depicted events. Do not assume how Toki learns of Gojo's death, when he learns it, or how other characters respond until a later chapter establishes those facts.
+- **Status:** Newly added manuscript; **[DRAFT — AUTHOR REVIEW PENDING]**. This chapter is not included in the older 2026-12-04 finalization register.
