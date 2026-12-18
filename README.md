@@ -33,7 +33,7 @@ These are preserved as source archives. They contain some chat/revision artifact
 ## Current manuscript layout
 
 - `Arc 8 - Crescendo/` — contains the existing Arc 8 chapter files for Chapters 65–69 and the preserved historical Chapter 71 copy.
-- `Manuscript/` — contains Chapter 070, the working Chapter 71 copy, Chapters 072–092 with existing numbering/filename gaps, and the historical Chapter 71 copy remains preserved in its original arc folder. Chapters 072, 076–077, 079–089, and 091 have draft/working-draft status in the available index or commit history. Chapters 090 and 092 have no explicit approval marker in their files or add commits; their approval status remains open. Chapter 075 remains the latest explicitly author-approved Arc 8 chapter in the reviewed references. Chapters 073–074 approval status remains unclear. Chapter 093 is absent from the inspected tree. Keep Chapter 71 onward in `Manuscript/`; do not move or duplicate files.
+- `Manuscript/` — contains the current working chapter sequence and preserves existing numbering and filename gaps. Chapter 110, “The Convergence,” has been added as a standalone cosmological lore chapter; Chapters 107–109 remain unverified as individual committed files. See `05_MANUSCRIPT_INDEX_AND_GAPS.md` for chapter-specific status and continuity notes. Keep Chapter 71 onward in `Manuscript/`; do not move or duplicate files.
 - `Drafts/` — contains the revised Arc 1 Chapter 3 passage, explicitly marked as a draft and not finalized. It is separate from the working `Manuscript/` sequence.
 
 - Chapters 1–61 are preserved in the two source PDFs, but have not yet been split into individual chapter files.
@@ -53,5 +53,5 @@ Keep current chapters from Chapter 71 onward in `Manuscript/`. Keep verified his
 
 ### Jujutsu Kaisen crossover manuscript
 
-- The latest committed JJK crossover chapter is `Manuscript/Chapter 106 - Butterfly Effect.md` (draft; author review pending).
+- The latest committed JJK crossover chapter verified in this update is `Manuscript/Chapter 106 - Butterfly Effect.md` (draft; author review pending). Chapter 110, “The Convergence,” is a separate DanMachi cosmological lore chapter, not a continuation of the JJK crossover sequence.
 - Chapter 105 is stored at `Manuscript/Chapter 105 - Sukuna.md`. Chapters 98–104 remain unverified as individual committed manuscript files; consult `05_MANUSCRIPT_INDEX_AND_GAPS.md` for the current sequence and continuity caveats.
