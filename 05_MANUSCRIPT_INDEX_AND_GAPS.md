@@ -292,3 +292,16 @@ overwrite a user-approved finalized chapter with a draft.
 - **Continuity boundary:** Chapter 105 ends with Sukuna inhabiting Megumi Fushiguro's body and Gojo Satoru dead on the battlefield. Chapter 106 introduces the bath and the transformed figure, but does not fully explain the metaphysical mechanics or precise relationship between Sukuna, the corpse, and the resulting body. Do not invent a definitive explanation until the author establishes it.
 - **Current crossover endpoint:** Chapter 106. Toki and Naoya have identified the Merger as an urgent threat; Sukuna's post-bath form has appeared. The chapter remains a draft and is not finalized/locked.
 - **Sequence caveat:** Chapters 98–104 remain unverified as individual committed manuscript files in the repository snapshot reviewed for this update. Do not infer their contents or silently fill their manuscript gaps.
+
+
+## Cosmological lore — Chapter One Hundred and Ten [CURRENT]
+
+- `Manuscript/Chapter 110 - The Convergence.md` — Chapter One Hundred and Ten, “The Convergence.” Added as a standalone lore / cosmological narrative; **[DRAFT — AUTHOR REVIEW PENDING]**.
+- The chapter establishes that the Beyonder's intervention in transporting Bell/Toki toward Gekai became the circumstance through which multiversal convergence became possible. The intervention creates an opportunity for individuals from countless separate realities to reach Gekai; it does not mean the Beyonder personally selects or arranges every arrival.
+- The Convergence is distinct from an ordinary summoning ritual, reincarnation system, dimensional portal, Falna, Arcanum, divine intervention, the Dungeon, or another established DanMachi power system. It does not guarantee that every universe will send someone.
+- Arrivals may occur through different circumstances. Individuals may arrive in existing bodies or through reincarnation; they may retain or lack memories and abilities from previous lives. Their original identities and histories are not automatically erased.
+- Gekai's established cosmology remains intact: Heaven and the gods, the mortal world, Falna, the Dungeon, magic, and spirits retain their distinctions. The gods are not made omniscient regarding other universes.
+- The chapter does not establish an invasion, replacement of Gekai, universal power level for outsiders, or a guarantee that every outsider becomes historically significant. The original DanMachi storyline continues.
+- **Terminology boundary:** Chapter 106 uses the phrase “artificial convergence” while discussing Kenjaku's proposed Merger in the Jujutsu Kaisen crossover. That is a separate, JJK-specific plot concept. Do not conflate it with the multiversal phenomenon named **The Convergence** in Chapter 110.
+- **Sequence caveat:** Chapters 107–109 were not verified as individual committed manuscript files during this update. Chapter 110 is stored at its requested number without inventing or filling those intervening manuscript entries.
+- **Status:** Draft pending author review. Do not add Chapter 110 to the finalized register unless the author explicitly finalizes it.
