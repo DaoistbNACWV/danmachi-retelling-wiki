@@ -247,3 +247,23 @@ This section is a navigation/status handoff. Chapters 87–92 are finalized manu
 - **Ending state:** Gojo Satoru is dead. Sukuna survives and leaves the devastated forest. Toki is not present; Gojo's final thought turns toward him, but Toki's knowledge, reaction, and next actions are not established here.
 - **Continuity boundary:** This checkpoint records the chapter's depicted events. Do not assume how Toki learns of Gojo's death, when he learns it, or how other characters respond until a later chapter establishes those facts.
 - **Status:** Newly added manuscript; **[DRAFT — AUTHOR REVIEW PENDING]**. This chapter is not included in the older 2026-12-04 finalization register.
+
+
+## Cosmological lore — Chapters 110–111 [DRAFT — AUTHOR REVIEW PENDING]
+
+### Chapter 110 — “The Convergence”
+- The Beyonder's intervention in transporting Bell/Toki toward Gekai creates the circumstances through which cross-universe arrival becomes possible.
+- The Convergence is an opportunity, not a universal summons or a single transportation mechanism. The Beyonder does not necessarily select or arrange every later arrival.
+- Gekai's established cosmology and original DanMachi storyline remain intact. The gods are not automatically omniscient about other universes.
+- Individuals may arrive through different circumstances, including transportation or reincarnation, and may or may not retain memories or abilities.
+
+### Chapter 111 — “Those Who Crossed”
+- Develops the diversity of arrivals without confirming every possible mechanism as a universal rule.
+- Allen Fromel is Naoya Zenin reincarnated after his death at Ryomen Sukuna's hands in the Jujutsu Kaisen universe. He retains his memories, personality, intelligence, combat experience, and obsession with speed.
+- Allen's surviving movement ability is recognized by Falna as **Instantaneous Movement**. Keep it distinct from the original Projection Sorcery; do not assume identical mechanics.
+- Allen's existing Freya Familia membership and established DanMachi history remain intact. Anya Fromel remains his younger sister. His misogyny and lack of romantic/sexual interest in women are retained; Freya's Charm does not captivate him, without a separate anti-charm skill or divine protection.
+- Allen suspects Bell may be a reincarnator or a parallel existence, but this is unconfirmed. He does not discover Bell's complete identity or connection to the Beyonder.
+- Karina, originating from *Mobile Legends: Bang Bang*, is an independent example of an outsider. Her exact arrival mechanism and unestablished reincarnation history remain open.
+- Similarities in techniques, abilities, personalities, or combat philosophies are not proof of shared origin. Outsiders do not automatically know about other universes or the Convergence.
+- **Sequence caveat:** Chapters 107–109 were not verified as committed manuscript files during this update. Do not invent their contents or infer events from the numbering gap.
+- **Status:** Both chapters are stored as draft lore chapters pending author review. Do not promote either to finalized/locked continuity without explicit author approval.
