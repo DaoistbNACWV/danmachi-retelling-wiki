@@ -168,3 +168,24 @@ Do not silently reconcile contradictions. Label them `[OPEN]`, `[CONFLICT]`, or 
 - Use the two PDFs as source material, but do not feed chat artifacts or promotional text to a writing model as story prose.
 - Keep finalized chapter text separate from summaries and reference notes.
 - When the author finalizes a new chapter or changes canon, update this cross-reference and `02_MASTER_CONTINUITY.md` together.
+
+## 10. Multiversal convergence and cross-world arrivals — Chapters 110–111 [DRAFT]
+
+**Source manuscripts:**
+- `Manuscript/Chapter 110 - The Convergence.md`
+- `Manuscript/Chapter 111 - Those Who Crossed.md`
+
+### Established chapter-level framework
+- Chapter 110 attributes the opening of cross-world possibilities to the circumstances of the Beyonder's intervention in Bell/Toki's transportation toward Gekai. This creates an opportunity; it is not a universal summons and does not mean the Beyonder personally arranges every arrival.
+- Chapter 111 establishes that arrival circumstances differ. Reincarnation and transportation are examples, not a complete or universally confirmed list of mechanisms.
+- Do not conflate cross-world convergence with Falna, Arcanum, the Dungeon, divine intervention, or the Jujutsu Kaisen Merger. Do not infer a universal power scale or universal compatibility rule.
+- Preserve each outsider's original history and identity. Arrival in Gekai does not retroactively rewrite the universe they departed.
+
+### Character-specific safeguards
+- **Allen Fromel / Naoya Zenin:** Naoya died at Ryomen Sukuna's hands in his original Jujutsu Kaisen universe. Allen is his reincarnated identity, not an unrelated person possessing Naoya's body. His current Freya Familia membership and established Gekai history are retained.
+- **Instantaneous Movement:** Falna recognizes the ability that survives through Allen's soul. Keep it distinct from Naoya's former Projection Sorcery; the chapter does not establish that every original mechanic transfers unchanged.
+- **Freya's Charm:** Allen is unaffected because he has no romantic or sexual interest in women and remains fixated on speed. Do not invent an anti-charm skill, divine protection, or other special resistance.
+- **Bell:** Allen's interpretation is suspicion only. He considers reincarnation and parallel-existence possibilities; he does not learn Bell's complete identity, history, or connection to the Beyonder.
+- **Karina:** Her origin is *Mobile Legends: Bang Bang*. Her exact arrival mechanism and any unestablished reincarnation history remain open. Do not use the chapter to invent those details.
+- **Knowledge boundaries:** Similar abilities, techniques, personalities, or fighting philosophies do not prove common origin. Outsiders do not automatically know other universes or the Convergence; Gekai's gods do not become universally omniscient.
+- **Canon status:** Chapters 110–111 are draft manuscripts pending author review. Their summaries document the current draft; do not treat them as finalized/locked until the author approves them.
