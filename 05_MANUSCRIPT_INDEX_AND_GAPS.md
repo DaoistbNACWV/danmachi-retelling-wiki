@@ -305,3 +305,18 @@ overwrite a user-approved finalized chapter with a draft.
 - **Terminology boundary:** Chapter 106 uses the phrase “artificial convergence” while discussing Kenjaku's proposed Merger in the Jujutsu Kaisen crossover. That is a separate, JJK-specific plot concept. Do not conflate it with the multiversal phenomenon named **The Convergence** in Chapter 110.
 - **Sequence caveat:** Chapters 107–109 were not verified as individual committed manuscript files during this update. Chapter 110 is stored at its requested number without inventing or filling those intervening manuscript entries.
 - **Status:** Draft pending author review. Do not add Chapter 110 to the finalized register unless the author explicitly finalizes it.
+
+
+## Cosmological lore — Chapter One Hundred and Eleven [CURRENT]
+
+- `Manuscript/Chapter 111 - Those Who Crossed.md` — Chapter One Hundred and Eleven, “Those Who Crossed.” Added as a standalone lore / multiversal-history chapter; **[DRAFT — AUTHOR REVIEW PENDING]**.
+- The chapter develops Chapter 110's Convergence by emphasizing that no universal arrival mechanism exists. Reincarnation, transportation, rebirth into a new identity, and other circumstances are possibilities, not a list of universally confirmed mechanisms.
+- **Allen Fromel** is established as the reincarnation of Naoya Zenin. Naoya's death at Ryomen Sukuna's hands in the Jujutsu Kaisen universe remains unchanged. Allen retains Naoya's memories, intelligence, personality, combat experience, and obsession with speed.
+- Allen's surviving movement ability is recognized by Falna as **Instantaneous Movement**. Preserve the distinction between his former Projection Sorcery and the ability manifested in Gekai; do not treat them as mechanically identical merely because of their connection.
+- Allen's established DanMachi history remains intact: he is already a member of the Freya Familia, and Anya Fromel remains his younger sister. His misogyny and lack of romantic or sexual interest in women are retained. Freya's Charm does not captivate him; no separate anti-charm skill, blessing, or protection is introduced.
+- Allen suspects that Bell Cranel may be another reincarnator or a parallel existence resembling someone from another reality. This remains suspicion only. Allen does not discover Bell's complete identity, history, or connection to the Beyonder.
+- **Karina**, originating from *Mobile Legends: Bang Bang*, is presented as an independent example of an individual from another cosmology reaching Gekai. Her exact arrival mechanism and any unestablished reincarnation history remain open. The manuscript's author-edited text includes the line “RIP Karina.” Do not infer a specific death event or arrival mechanism from that line alone.
+- The chapter reiterates that resemblance between abilities, techniques, personalities, or combat philosophies is not proof of shared origin. Outsiders do not automatically possess knowledge of other universes or the Convergence.
+- Gekai's existing history, organizations, conflicts, Falna, Dungeon, and original DanMachi storyline continue. Outsiders become part of society through their actions and established narrative roles, not merely because of their origins.
+- **Continuity boundary:** Chapter 111 expands the examples and implications introduced in Chapter 110. It does not create a single cross-world transport system, make every outsider a reincarnator, grant Bell control over the Convergence, or change Chapter 110's cosmological rules.
+- **Status:** Draft pending author review. Do not add Chapter 111 to the finalized register unless the author explicitly finalizes it.
