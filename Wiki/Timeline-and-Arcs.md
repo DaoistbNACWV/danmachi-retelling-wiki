@@ -4,10 +4,13 @@
 
 This is a navigation index, not a reconstructed full chronology. Arc titles are established project labels. Chapter ranges and events are included only where repository sources support them.
 
-## Manuscript approval status — author confirmation 2026-12-04
+## Manuscript approval status — author confirmation 2026-12-20
 
-All individual chapter files currently posted in the repository are **[FINALIZED / LOCKED]**. The exact inventory is in [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md). Any older `[FINALIZED / LOCKED]`, `[FINALIZED / LOCKED]`, or approval-open label in this navigation page is superseded for files in that register; dated historical audit notes remain historical. This changes manuscript approval status only, not the evidence classification of claims inside a chapter. Intentional minor inconsistencies remain preserved.
+All 48 individual chapter-file paths listed in [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md) are **[CANON / FINALIZED / LOCKED]**. This consists of 31 paths confirmed on 2026-12-04 and 17 additional existing manuscript paths confirmed on 2026-12-20. The two Chapter 71 copies remain preserved. The two source-PDF archives remain preserved.
 
+The current numbered manuscript endpoint is Chapter 111, “Those Who Crossed.” Individual manuscript files for Chapters 98 and 107 were not present in the inspected `Manuscript/` tree; these remain file/migration gaps, not invented or reconstructed chapters. Finalized chapter events are canon as depicted, but character beliefs, theories, rumors, and interpretations remain attributed claims rather than automatically objective facts. Preserve intentional minor inconsistencies and narrative imperfections.
+
+Older dated endpoint and approval notes on this page are historical snapshots and are superseded by the current register and this status update. This approval does not complete the Arcs 1–8 Markdown migration or resolve mechanics and knowledge boundaries left open by the chapters.
 ## Arc directory
 
 | Arc | Title | Evidence currently recorded |
@@ -19,7 +22,7 @@ All individual chapter files currently posted in the repository are **[FINALIZED
 | 5 | **Spectre** | Title established; detailed source checkpoint is missing from the currently indexed material. |
 | 6 | **Point of Divergence** | Title established; Chapter 39 carries an Arc 6 label in the first source PDF. More boundary verification is required. |
 | 7 | **Rolling the Dice** | Chapters 41–61 are in the second source PDF. Chapter 46, “Arson,” is a documented checkpoint. |
-| 8 | **Crescendo** | Posted Arc 8 manuscript files are finalized per the 2026-12-04 author confirmation. The current numbered manuscript endpoint is Chapter 92; Chapter 71's active and historical copies are preserved. Full Arcs 1–8 Markdown migration remains incomplete. |
+| 8 | **Crescendo** | Posted Arc 8 manuscript files in the finalization register are finalized. Chapter 71's active and historical copies are preserved. Full Arcs 1–8 Markdown migration remains incomplete. |
 
 ## Verified chapter checkpoints
 
