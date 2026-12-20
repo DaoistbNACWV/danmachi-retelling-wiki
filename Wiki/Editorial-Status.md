@@ -6,13 +6,13 @@ This page makes the limits of the current archive visible. It should be updated 
 
 ## Current state
 
-**Wiki:** Framework and reference pages remain active; manuscript approval status was author-confirmed on 2026-12-04.  
-**Manuscript:** Every individual chapter file currently posted in the repository is **[FINALIZED / LOCKED]** by the author. See [Manuscript Finalization Register](../Manuscript/FINALIZATION-REGISTER.md) for the exact 31 file paths and the two finalized source-PDF archives. Older draft/working-draft labels in historical audit entries are snapshots and are superseded for files listed in the register.  
-**Latest finalized numbered manuscript:** Chapter 92, “Limits.” Chapter 93 is not present in the inspected repository tree.  
+**Wiki:** Framework and reference pages remain active; manuscript approval status was author-confirmed on 2026-12-20, extending the 2026-12-04 confirmation.  
+**Manuscript:** All 48 individual chapter-file paths currently listed in `Manuscript/FINALIZATION-REGISTER.md` are **[CANON / FINALIZED / LOCKED]**. This includes the 31 paths confirmed on 2026-12-04 and 17 additional existing manuscript files confirmed on 2026-12-20. The two source-PDF archives remain preserved finalized source archives.  
+**Latest finalized numbered manuscript:** Chapter 111, “Those Who Crossed.”  
+**Numbering gaps:** No individual Chapter 98 or Chapter 107 manuscript file was present in the inspected `Manuscript/` tree. These are file/migration gaps only; no missing prose has been invented or reconstructed.  
 **Preserved duplicate:** Chapter 71 exists in both the active `Manuscript/` path and the historical Arc 8 path; both copies are finalized and remain untouched.  
-**Migration completeness:** Finalization does not mean the full Arcs 1–8 manuscript has been split into individual Markdown files. Chapters 1–61 remain represented by two source PDFs, and the known migration gaps/boundaries remain open.  
-**Continuity:** The DanMachi-to-JJK crossover chapters are finalized as posted manuscript. The separate JJK worldbuilding foundation and ability-reference documents retain their own PROVISIONAL/OPEN classifications where specified. A finalized chapter does not automatically turn a character's theory, rumor, or interpretation into objective fact.
-
+**Migration completeness:** Finalization does not mean the full Arcs 1–8 manuscript has been split into individual Markdown files. Chapters 1–61 remain represented by two source PDFs, and known migration gaps/boundaries remain open.  
+**Continuity:** The finalized manuscripts establish their depicted events as story canon. Character beliefs, theories, rumors, interpretations, and mistaken recollections remain attributable to their speakers and are not automatically objective facts. Separate reference theories and unresolved mechanics retain their own evidence classifications where the manuscripts do not settle them. Intentional narrative imperfections remain preserved.
 ## Historical audit snapshot — 2026-11-27 (superseded manuscript statuses)
 
 - **Repository / branch:** The requested legacy repository name resolves to `DaoistbNACWV/danmachi-retelling-wiki`; the audited branch is `main`. The pre-audit HEAD was [`71032534`](https://github.com/DaoistbNACWV/danmachi-retelling-wiki/commit/7103253410ae187bb72edaaa7d07a15158547714), 13 commits ahead of the previous audited HEAD `54fac910`.
