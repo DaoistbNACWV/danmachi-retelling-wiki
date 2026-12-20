@@ -10,6 +10,16 @@
 
 The two Chapter 71 copies remain preserved and both are finalized. The original Chapters 1–40 and 41–61 PDFs remain finalized source archives, not individually extracted Markdown chapters. This finalization does not fill migration gaps or create missing chapter numbers. No chapter prose was changed.
 
+
+## Author finalization addendum — 2026-12-20
+
+The author confirms that all existing numbered manuscript files from Chapters 93–111 present in `Manuscript/` are **[CANON / FINALIZED / LOCKED]**, as listed by exact path in [Manuscript/FINALIZATION-REGISTER.md](Manuscript/FINALIZATION-REGISTER.md). This adds 17 individual paths to the 31 paths confirmed on 2026-12-04, for 48 finalized individual chapter-file paths total.
+
+This approval supersedes draft, working-draft, author-review-pending, provisional, and approval-open labels for those exact files. It establishes the chapter material as story canon without converting character beliefs, theories, rumors, interpretations, or mistaken recollections into objective facts. Preserve knowledge boundaries and intentional narrative imperfections.
+
+The current numbered manuscript endpoint is **Chapter 111, “Those Who Crossed.”** Chapters 98 and 107 have no individual manuscript files in the inspected repository tree. These numbering gaps remain visible; do not invent, reconstruct, or renumber missing prose. Older endpoint/status notes below are historical snapshots and are superseded by this dated addendum and the finalization register.
+
+
 ## Purpose
 
 This document prevents a continuity pack from being mistaken for the
@@ -165,7 +175,7 @@ overwrite a user-approved finalized chapter with a draft.
 - Its revision note states that Bell does not physically age, grow, or change inside the Land of Dreams. His development there is intellectual and experiential only, and his awareness of the Being is gradual and subtle.
 - This finalized chapter passage is authoritative manuscript material; preserve the stated distinction that Bell's body does not physically age in the Land of Dreams. Do not silently promote it to locked continuity.
 
-## Current finalized manuscript endpoint — 2026-12-04
+## Historical endpoint snapshot — 2026-12-04 (superseded by 2026-12-20 addendum)
 
 - The highest-numbered file in `Manuscript/` is Chapter 92, “Limits.” Chapters 85–92 are present with the existing numbering and filename variations recorded below. All posted chapter files are finalized per the 2026-12-04 author confirmation.
 - Chapter 79, “Leads,” is present in `Manuscript/Chapter 079 - Leads.md`; the earlier missing-file note is superseded.
